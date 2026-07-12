@@ -1,0 +1,12 @@
+{
+  "plan_version": "2.8",
+  "snapshot_date": "2026-07-11",
+  "primary_emphasis": "Aerobic volume",
+  "confidence_pct": 75,
+  "planned_counts": {
+    "walk_recovery": 3,
+    "running": 2,
+    "strength": 1,
+    "cycling_quality": 1
+  }
+}

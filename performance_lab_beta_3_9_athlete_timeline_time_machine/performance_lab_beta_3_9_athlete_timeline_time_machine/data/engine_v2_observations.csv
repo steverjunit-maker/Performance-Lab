@@ -1,0 +1,5 @@
+observation,evidence,confidence,signal
+Cycling efficiency trend now uses fixed-HR power as a core metric.,Power @150 bpm changed +43.5 W from first to latest cycling month.,high,positive
+Engine V2 now has stream-derived power curve support.,15 activities have at least one calculated power-duration point.,high,neutral
+Running metrics are now separated from cycling metrics.,19 running activities included in sport-specific monthly metrics.,medium,positive
+Engine completeness improved from summary-level to stream-aware analysis.,15 activities include record streams; 200 include HR; 189 include power.,high,positive

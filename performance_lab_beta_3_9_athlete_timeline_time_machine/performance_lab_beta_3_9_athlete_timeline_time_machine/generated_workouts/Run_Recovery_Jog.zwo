@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+  <author>Performance Lab</author>
+  <name>Recovery Jog</name>
+  <description>Maintain running frequency without adding meaningful fatigue.</description>
+  <sportType>run</sportType>
+  <durationType>time</durationType>
+  <tags><tag name="Performance Lab"/></tags>
+  <workout>
+    <Warmup Duration="300" PowerLow="0.300" PowerHigh="0.500" pace="0"/>
+    <SteadyState Duration="1500" Power="0.580" pace="0"/>
+    <Cooldown Duration="300" PowerLow="0.480" PowerHigh="0.250" pace="0"/>
+    <textevent timeoffset="630" message="Settle into rhythm. Smooth and controlled." duration="10"/>
+    <textevent timeoffset="1302" message="Stay tall, relaxed, and protect your stride." duration="10"/>
+    <textevent timeoffset="1848" message="Finish the planned work with the same form." duration="10"/>
+  </workout>
+</workout_file>

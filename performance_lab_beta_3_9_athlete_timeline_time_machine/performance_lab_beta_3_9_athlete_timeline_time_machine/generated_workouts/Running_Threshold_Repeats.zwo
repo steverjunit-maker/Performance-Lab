@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+  <author>Performance Lab</author>
+  <name>Run Threshold Repeats</name>
+  <description>Build sustainable running threshold with controlled recoveries.</description>
+  <sportType>run</sportType>
+  <durationType>time</durationType>
+  <tags><tag name="Performance Lab"/></tags>
+  <workout>
+    <Warmup Duration="600" PowerLow="0.250" PowerHigh="0.750" pace="0"/>
+    <IntervalsT Repeat="3" OnDuration="600" OffDuration="120" OnPower="0.880" OffPower="0.700" pace="0"/>
+    <Cooldown Duration="480" PowerLow="0.678" PowerHigh="0.250" pace="0"/>
+    <textevent timeoffset="972" message="Settle into rhythm. Smooth and controlled." duration="10"/>
+    <textevent timeoffset="2008" message="Stay tall, relaxed, and protect your stride." duration="10"/>
+    <textevent timeoffset="2851" message="Finish the planned work with the same form." duration="10"/>
+  </workout>
+</workout_file>

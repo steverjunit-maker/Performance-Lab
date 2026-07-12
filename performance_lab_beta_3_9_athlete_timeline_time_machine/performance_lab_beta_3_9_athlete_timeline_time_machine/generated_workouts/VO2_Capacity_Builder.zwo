@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+  <author>Performance Lab</author>
+  <name>VO2 Capacity Builder</name>
+  <description>Increase aerobic ceiling with form-preserving intervals. Built from current Performance Lab readiness (74/100), Athlete DNA and coaching priorities.</description>
+  <sportType>bike</sportType>
+  <tags><tag name="Performance Lab"/></tags>
+  <workout>
+    <Warmup Duration="720" PowerLow="0.450" PowerHigh="0.780" pace="0"/>
+    <IntervalsT Repeat="5" OnDuration="240" OffDuration="240" OnPower="1.120" OffPower="0.480" pace="0"/>
+    <textevent timeoffset="1020" message="Settle in. Smooth pressure and relaxed shoulders." duration="10"/>
+    <textevent timeoffset="1650" message="Stay patient. Good form makes the work count." duration="10"/>
+    <textevent timeoffset="2880" message="Finish the plan, not more than the plan." duration="10"/>
+    <Cooldown Duration="180" PowerLow="0.550" PowerHigh="0.300" pace="0"/>
+  </workout>
+</workout_file>

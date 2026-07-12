@@ -1,0 +1,15 @@
+<workout_file>
+  <author>Steve</author>
+  <name>W1-1 Threshold</name>
+  <description>Week 1 threshold created by steve</description>
+  <sportType>run</sportType>
+  <durationType>time</durationType>
+  <tags>
+    <tag name="Intervals"/>
+  </tags>
+  <workout>
+    <Warmup Duration="600" PowerLow="0.25" PowerHigh="0.75" pace="0"/>
+    <IntervalsT Repeat="3" OnDuration="600" OffDuration="120" OnPower="0.88" OffPower="0.7" pace="0"/>
+    <Cooldown Duration="480" PowerLow="0.678" PowerHigh="0.25" pace="0"/>
+  </workout>
+</workout_file>

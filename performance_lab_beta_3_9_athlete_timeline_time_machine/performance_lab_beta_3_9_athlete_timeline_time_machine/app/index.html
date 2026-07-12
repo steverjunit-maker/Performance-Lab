@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Performance Lab Beta 3.9 — Athlete Timeline & Time Machine</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="side">
+      <div class="brand"><div class="logo">PL</div><div><div class="brand-title">Performance Lab</div><div class="brand-sub">Beta 3.9</div></div></div>
+      <nav>
+        <button class="nav active" data-view="mission">Intelligence Dashboard</button>
+        <button class="nav" data-view="timeline">Athlete Timeline</button>
+        <button class="nav" data-view="workouts">Workout Intelligence</button>
+        <button class="nav" data-view="library">Workout Library</button>
+        <button class="nav" data-view="calendar">Calendar</button>
+        <button class="nav" data-view="builder">Workout Builder</button>
+        <button class="nav" data-view="trends">Performance Trends</button>
+        <button class="nav" data-view="reports">Monthly Reports</button>
+        <button class="nav" data-view="status">System Status</button>
+      </nav>
+      <div class="principle"><strong>Build rule</strong><span>One real feature. Finish it. Then move on.</span></div>
+    </aside>
+    <main class="main">
+      <header class="top">
+        <div><div class="eyebrow">Performance Lab Beta 3.9</div><h1 id="pageTitle">Performance Intelligence.</h1><p id="pageSubtitle">Your daily briefing, decision, trajectory, and next actions in one place.</p></div>
+        <div class="mode-card"><span class="pill ok" id="apiStatus">Checking API…</span><span class="pill" id="intelCacheStatus">Intelligence starting…</span><span class="pill">Local app</span><span class="pill">Telemetry UI</span></div>
+      </header>
+      <section id="view-mission" class="view active">
+        <section class="panel intelligence-panel">
+          <div class="intel-hero">
+            <div><span class="eyebrow">Daily intelligence briefing</span><h2 id="intelGreeting">Loading your briefing…</h2><p id="intelHeadline">Combining recovery, coaching, training history, goals, and forecasts.</p></div>
+            <div class="intel-hero-actions"><button id="intelOpenBuilder" class="builder-button">Build recommended workout</button><button id="intelOpenCalendar" class="small-action">Open calendar</button></div>
+          </div>
+          <div id="intelDecisionStrip" class="intel-decision-strip"></div>
+          <div class="intel-primary-grid">
+            <article id="intelTodayCard" class="intel-card intel-today"></article>
+            <article id="intelReadinessCard" class="intel-card intel-readiness"></article>
+            <article id="intelScheduleCard" class="intel-card intel-schedule"></article>
+          </div>
+          <div class="intel-secondary-grid">
+            <article id="intelTrajectoryCard" class="intel-card"></article>
+            <article id="intelDnaCard" class="intel-card"></article>
+            <article id="intelGoalCard" class="intel-card"></article>
+            <article id="intelEvidenceCard" class="intel-card"></article>
+          </div>
+          <div id="intelAlerts" class="intel-alerts"></div>
+        </section>
+        <section class="panel mission-panel legacy-hub">
+          <div class="module-title"><strong>Deep athlete view</strong><span>Detailed engines and supporting evidence</span></div>
+          <div id="profileSnapshot" class="profile-snapshot hub-snapshot"></div>
+          <div class="decision-grid">
+            <div class="decision-card priority"><div class="decision-icon">⭐</div><div><h3>Today's Priority</h3><div id="missionPriority"></div></div></div>
+            <div class="decision-card progress"><div class="decision-icon">📈</div><div><h3>Biggest Progress</h3><div id="missionProgress"></div></div></div>
+            <div class="decision-card watch"><div class="decision-icon">⚠️</div><div><h3>Watch List</h3><div id="missionWatch"></div></div></div>
+            <div class="decision-card thought"><div class="decision-icon">💡</div><div><h3>Coach's One Thought</h3><div id="missionThought"></div></div></div>
+          </div>
+          <div class="hub-compact-grid tri">
+            <div class="chart-wrap journey-card"><div class="chart-title"><div><strong>Journey</strong></div></div><div id="profileJourney" class="profile-journey compact-journey"></div></div>
+            <div class="chart-wrap dna-card-wrap"><div class="chart-title"><div><strong>Athlete DNA</strong></div></div><div id="profileDna" class="dna-grid compact-dna"></div></div>
+            <div class="chart-wrap strengths-card"><div class="chart-title"><div><strong>Strengths & opportunities</strong></div></div><div id="profileStrengths" class="profile-lists stacked"></div></div>
+          </div>
+          <div id="athleteDnaV1" class="chart-wrap athlete-dna-v1-wrap"></div>
+          <div id="recoveryPulse" class="chart-wrap recovery-wrap"></div>
+          <div id="adaptationPulse" class="chart-wrap adaptation-wrap"></div>
+          <div id="periodizationPulse" class="chart-wrap periodization-wrap"></div>
+          <div id="predictionPulse" class="chart-wrap prediction-wrap"></div>
+          <div id="fusionPulse" class="chart-wrap fusion-wrap"></div>
+          <div id="coachPulse" class="chart-wrap coach-engine-wrap"></div>
+          <div id="memoryPulse" class="chart-wrap memory-wrap"></div>
+          <div id="planPulse" class="chart-wrap planning-wrap"></div>
+          <div id="planFeedbackPulse" class="chart-wrap plan-feedback-wrap"></div>
+          <div id="physiologyPulse" class="chart-wrap physiology-wrap"></div>
+          <div class="hub-bottom-grid">
+            <div class="chart-wrap coming-card"><div class="chart-title"><div><strong>Coming up</strong></div></div><div id="missionComingUp"></div></div>
+            <div class="chart-wrap observation-wrap bottom-observation"><div class="chart-title"><div><strong>Observation Engine</strong></div></div><div id="missionObservation" class="observation-box">Loading observation…</div></div>
+          </div>
+
+        </section>
+      </section>
+
+
+      <section id="view-timeline" class="view">
+        <section class="panel timeline-panel">
+          <div class="panel-head"><div><h2>Athlete Timeline & Time Machine</h2><p>Travel through your training history. Every snapshot is calculated using only information available at that point in time.</p></div><span class="pill ok">Historically bounded</span></div>
+          <div class="timeline-controls">
+            <button id="timelinePlay" class="builder-button">▶ Play evolution</button>
+            <button id="timelinePrev" class="small-action">← Earlier</button>
+            <input id="timelineSlider" type="range" min="0" max="0" value="0" step="1" aria-label="Athlete timeline month">
+            <button id="timelineNext" class="small-action">Later →</button>
+            <button id="timelineLatest" class="small-action">Latest</button>
+          </div>
+          <div class="timeline-date-row"><strong id="timelineDate">Loading timeline…</strong><span id="timelinePosition"></span></div>
+          <div id="timelineMarkers" class="timeline-markers"></div>
+          <div class="timeline-hero-grid">
+            <article class="timeline-card timeline-coach" id="timelineCoach"></article>
+            <article class="timeline-card" id="timelineMetrics"></article>
+            <article class="timeline-card" id="timelineMonth"></article>
+          </div>
+          <div class="timeline-main-grid">
+            <article class="timeline-card"><div class="timeline-card-head"><div><span class="eyebrow">Evolution</span><h3>Performance trajectory</h3></div><div class="timeline-legend"><span class="ftp">FTP</span><span class="weight">Weight</span><span class="recovery">Recovery</span></div></div><div id="timelineChart" class="timeline-chart"></div></article>
+            <article class="timeline-card"><div class="timeline-card-head"><div><span class="eyebrow">Historical phenotype</span><h3>Athlete DNA at this point</h3></div></div><div id="timelineDna" class="timeline-dna"></div></article>
+          </div>
+          <article class="timeline-card timeline-story"><div class="timeline-card-head"><div><span class="eyebrow">Evolution note</span><h3>What changed during this period</h3></div></div><p id="timelineNarrative"></p><div id="timelineChanges" class="timeline-changes"></div></article>
+          <p id="timelineMethod" class="timeline-method"></p>
+        </section>
+      </section>
+
+      <section id="view-library" class="view">
+        <section class="panel library-panel">
+          <div class="panel-head"><div><h2>Workout Library</h2><p>Your permanent athlete database. Every matched FIT + ZWO import is stored here and remains available after restarting the app.</p></div><span class="pill ok">Permanent local database</span></div>
+          <div id="librarySummary" class="library-summary"></div>
+          <div class="library-toolbar"><input id="librarySearch" class="search" placeholder="Search workout, file, or tag"><select id="librarySport" class="select"><option value="all">All sports</option><option value="cycling">Cycling</option><option value="running">Running</option></select><select id="libraryType" class="select"><option value="all">All workout types</option><option value="endurance">Endurance</option><option value="threshold">Threshold</option><option value="vo2">VO₂</option></select></div>
+          <div class="library-layout"><div id="libraryList" class="library-list"></div><div id="libraryDetail" class="library-detail"><div class="empty"><h3>Select a workout</h3><p>Open any permanent workout record to review its files, analysis, and downstream engine connections.</p></div></div></div>
+        </section>
+      </section>
+
+
+      <section id="view-calendar" class="view">
+        <section class="panel calendar-panel">
+          <div class="panel-head"><div><h2>Interactive Calendar</h2><p>Workouts, plans, recovery, sleep, body composition, and notes connected by date.</p></div><span class="pill ok">Athlete timeline</span></div>
+          <div class="calendar-toolbar">
+            <button id="calendarPrev" class="small-action">← Previous</button>
+            <button id="calendarToday" class="small-action">Latest data</button>
+            <h3 id="calendarMonthTitle">Month</h3>
+            <button id="calendarNext" class="small-action">Next →</button>
+          </div>
+          <div id="calendarSummary" class="calendar-summary"></div>
+          <div class="calendar-workspace">
+            <div><div class="calendar-weekdays"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div><div id="calendarGrid" class="calendar-grid"></div></div>
+            <aside id="calendarDayDetail" class="calendar-day-detail"><div class="empty"><h3>Select a day</h3><p>Click any date to inspect everything recorded or planned for that day.</p></div></aside>
+          </div>
+        </section>
+      </section>
+
+      <section id="view-builder" class="view">
+        <section class="panel builder-panel">
+          <div class="panel-head"><div><h2>Workout Builder V1.5</h2><p>Generate adaptive cycling or running sessions from today’s readiness, coaching priorities, Athlete DNA, and performance forecasts.</p></div><span class="pill ok">ZWO export</span></div>
+          <div id="builderRuntimeNote" class="builder-runtime-note">Live adaptive mode</div><div id="builderContext" class="builder-context"></div>
+          <div class="builder-sport-toggle" role="group" aria-label="Workout sport">
+            <button class="builder-sport active" data-sport="cycling">Cycling</button>
+            <button class="builder-sport" data-sport="running">Running</button>
+          </div>
+          <div id="builderRecommendationBanner" class="builder-recommendation-banner" aria-live="polite"></div>
+          <div class="builder-controls">
+            <label>Workout type<select id="builderType" class="select">
+              <option value="endurance">Endurance</option>
+              <option value="sweet_spot">Sweet Spot</option>
+              <option value="threshold">Threshold</option>
+              <option value="vo2">VO₂ Max</option>
+              <option value="recovery">Recovery</option>
+            </select></label>
+            <label>Duration<select id="builderDuration" class="select"><option>35</option><option>45</option><option selected>60</option><option>75</option><option>90</option></select></label>
+            <label id="builderBenchmarkLabel">FTP (watts)<input id="builderFtp" class="search" type="text" inputmode="decimal" /></label>
+            <button id="builderGenerate" class="builder-button">Build workout</button>
+          </div>
+          <div class="chart-wrap builder-library-wrap">
+            <div class="module-title"><strong>Pre-built workout library</strong><span>Choose, preview, or download any included workout</span></div>
+            <p class="builder-library-help">These are the ready-made Performance Lab workouts for the selected sport. “Use in builder” loads one into the controls above; “Download .ZWO” exports it immediately.</p>
+            <div id="builderLibrary" class="builder-library"></div>
+          </div>
+          <div id="builderOutput"></div>
+        </section>
+      </section>
+
+      <section id="view-workouts" class="view">
+
+        <section class="panel import-panel">
+          <div class="panel-head"><div><h2>Permanent Workout Import</h2><p>Import a structured workout with ZWO + FIT, or import a FIT activity by itself for outdoor rides, outdoor runs, races, and free workouts.</p></div><span class="pill ok">Beta 3.6.1 flexible import</span></div>
+          <form id="pairImportForm" class="import-form">
+            <label>Planned workout (.zwo) <span class="optional-label">optional</span><input id="importZwo" type="file" accept=".zwo,application/xml,text/xml"></label>
+            <label>Completed activity (.fit)<input id="importFit" type="file" accept=".fit,application/octet-stream" required></label>
+            <label>Running threshold pace<input id="importPace" type="text" value="9:00" placeholder="9:00"></label>
+            <label>Cycling FTP<input id="importFtp" type="number" value="198" min="50" max="500"></label>
+            <label class="import-notes-field">Athlete notes <span class="optional-label">optional</span><textarea id="importUserNotes" placeholder="How it felt, weather, pain, equipment changes, fueling, route conditions…"></textarea></label>
+            <button id="importAnalyze" class="builder-button" type="submit">Import & save</button>
+          </form>
+          <div id="importStatus" class="import-status info"><strong>Ready</strong><span>Add a FIT file. Include a ZWO when the activity followed a planned workout.</span></div>
+          <div class="import-layout"><div><div class="module-title"><strong>Matched import history</strong><span>Stored locally in this Performance Lab build</span></div><div id="importHistory" class="import-history"></div></div><div id="importResult" class="import-result"><div class="empty"><h2>No imported pair selected</h2><p>Your running or cycling execution analysis will appear here.</p></div></div></div>
+        </section>
+        <div class="grid-two">
+          <section class="panel list-panel">
+            <div class="panel-head"><div><h2>Workout access</h2><p>Use Structured for ZWO execution analysis, or All Workouts to inspect every imported FIT file.</p></div></div>
+            <div class="list-mode-row"><button class="list-mode active" data-mode="structured">Structured</button><button class="list-mode" data-mode="all">All Workouts</button></div>
+            <div class="filter-row"><select id="typeFilter" class="select"><option value="all">All types</option><option value="Threshold">Threshold</option><option value="VO2">VO2</option><option value="Sweet Spot">Sweet Spot</option><option value="cycling">Cycling</option><option value="running">Running</option><option value="walking">Walking</option></select><input id="workoutSearch" class="search" placeholder="Search files / categories…" /></div>
+            <div id="workoutList" class="workout-list"></div>
+          </section>
+          <section class="panel detail-panel">
+            <div id="emptyState" class="empty"><div class="empty-icon">↗</div><h2>Select a workout</h2><p>Choose a structured workout for full ZWO execution analysis, or switch to All Workouts to inspect any imported FIT file.</p></div>
+            <div id="detail" class="detail hidden"></div>
+          </section>
+        </div>
+      </section>
+
+      <section id="view-trends" class="view">
+        <section class="panel trends-panel">
+          <div class="panel-head"><div><h2>Performance Trends</h2><p>Progress over time across cycling, running, body composition and recovery.</p></div><span class="pill ok">Weekly view</span></div>
+          <div class="trend-tabs" id="trendTabs">
+            <button class="trend-tab active" data-trend="cycling">Cycling</button>
+            <button class="trend-tab" data-trend="running">Running</button>
+            <button class="trend-tab" data-trend="body">Body</button>
+            <button class="trend-tab" data-trend="recovery">Recovery</button>
+          </div>
+          <div class="trend-hero"><h3 id="trendTitle">Cycling trends</h3><p id="trendSummary">Loading…</p></div>
+          <div id="trendObservations" class="observation-mini-grid"></div>
+          <div id="engineTrendStrip"></div>
+          <div id="trendAthleteDna" class="athlete-dna-v1-wrap"></div>
+          <div id="trendRecovery" class="recovery-wrap"></div>
+          <div id="trendAdaptation" class="adaptation-wrap"></div><div id="trendPrediction" class="prediction-wrap"></div>
+          <div id="trendPeriodization" class="periodization-wrap"></div>
+          <div id="trendFusion" class="fusion-wrap"></div>
+          <div id="trendCoach" class="coach-engine-wrap"></div>
+          <div id="trendMemory" class="memory-wrap"></div>
+          <div id="trendPlan" class="planning-wrap"></div>
+          <div id="trendPlanFeedback" class="plan-feedback-wrap"></div>
+          <div id="trendPhysiology" class="physiology-wrap"></div>
+          <div id="trendGoals" class="goal-grid"></div><div id="trendGoalEngine" class="goal-engine-grid"></div>
+          <div id="trendWhatChanged" class="what-changed-grid"></div>
+          <div id="trendKpis" class="kpi-grid"></div>
+          <div id="trendDrivers" class="driver-grid"></div>
+          <div id="trendActionCards" class="action-grid"></div>
+          <div class="trend-layout">
+            <div class="chart-wrap"><div class="chart-title"><div><strong id="trendChart1Title">Trend chart</strong><p id="trendChart1Desc">Primary sport-specific trend.</p></div></div><div id="trendChart1"></div></div>
+            <div class="chart-wrap"><div class="chart-title"><div><strong id="trendChart2Title">Supporting chart</strong><p id="trendChart2Desc">Secondary trend context.</p></div></div><div id="trendChart2"></div></div>
+          </div>
+          <div id="trendCyclingContext" class="trend-layout">
+            <div class="chart-wrap"><div class="chart-title"><div><strong>Body context</strong><p>Restored from the previous Cycling Trends view: scale context for power-to-weight progress.</p></div></div><div id="trendBodyContext"></div></div>
+            <div class="chart-wrap"><div class="chart-title"><div><strong>Structured execution</strong><p>Restored from the previous Cycling Trends view: matched FIT + ZWO execution scores over time.</p></div></div><div id="trendExecutionContext"></div></div>
+          </div>
+          <div class="trend-layout">
+            <div class="chart-wrap"><div class="chart-title"><div><strong>Timeline milestones</strong><p>Month-by-month story of the current build.</p></div><span class="pill">Journey</span></div><div id="trendTimeline" class="timeline-mini"></div></div>
+            <div class="chart-wrap"><div class="chart-title"><div><strong>Supporting evidence</strong><p>Workouts or data points that support this trend.</p></div><span class="pill">Evidence</span></div><div id="trendSupport" class="support-list"></div></div>
+          </div>
+          <div class="chart-wrap"><div class="chart-title"><div><strong>Coach interpretation</strong><p>What happened, why it matters, and what to do next.</p></div><span class="pill">Calculated</span></div><div id="trendInsights" class="insight-list"></div></div>
+        </section>
+      </section>
+
+
+      <section id="view-reports" class="view">
+        <section class="panel reports-panel">
+          <div class="panel-head"><div><h2>Monthly Reports</h2><p>Compact monthly review: what changed, what mattered, and what to focus on next.</p></div><select id="reportMonth" class="select"></select></div>
+          <div id="reportHero" class="report-hero"></div>
+          <div class="report-grid compact-four" id="reportTotals"></div>
+          <div class="report-grid compact-three" id="reportAtGlance"></div>
+          <div id="reportAthleteDna" class="athlete-dna-v1-wrap"></div>
+          <div id="reportRecovery" class="recovery-wrap"></div><div id="reportPrediction" class="prediction-wrap"></div><div class="chart-wrap"><div class="chart-title"><div><strong>Goal priorities</strong></div></div><div id="reportGoalEngine" class="report-list"></div></div>
+          <div id="reportAdaptation" class="adaptation-wrap"></div>
+          <div id="reportFusion" class="fusion-wrap"></div>
+          <div id="reportCoach" class="coach-engine-wrap"></div>
+          <div id="reportMemory" class="memory-wrap"></div>
+          <div id="reportPlan" class="planning-wrap"></div>
+          <div id="reportPlanFeedback" class="plan-feedback-wrap"></div>
+          <div id="reportPhysiology" class="physiology-wrap"></div>
+          <div id="reportPeriodization" class="periodization-wrap"></div>
+          <div class="report-layout">
+            <div class="chart-wrap"><div class="chart-title"><div><strong>Month at a Glance</strong></div></div><div id="reportSummary" class="report-summary"></div></div>
+            <div class="chart-wrap"><div class="chart-title"><div><strong>Key Wins</strong></div></div><div id="reportWins" class="report-list"></div></div>
+          </div>
+          <div class="report-layout">
+            <div class="chart-wrap"><div class="chart-title"><div><strong>Watch Items</strong></div></div><div id="reportWatch" class="report-list"></div></div>
+            <div class="chart-wrap"><div class="chart-title"><div><strong>Next Month Focus</strong></div></div><div id="reportFocus" class="report-list"></div></div>
+          </div>
+          <div class="chart-wrap"><div class="chart-title"><div><strong>Evidence</strong></div></div><div id="reportObservations" class="observation-mini-grid"></div></div>
+        </section>
+      </section>
+
+      <section id="view-status" class="view">
+        <section class="panel"><h2>Beta 3.8.3 status</h2><div id="statusGrid" class="status-grid"></div><div class="note-box"><strong>What changed in this build?</strong><p>Recommended Workout Sport Sync added: Ride always activates Cycling and Run always activates Running before the recommendation is generated.</p></div><div id="engineStatus" class="engine-status"></div></section>
+      </section>
+    </main>
+  </div>
+
+  <div id="recommendedSportModal" class="recommended-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="recommendedModalTitle">
+    <div class="recommended-modal-card">
+      <span class="eyebrow">Build recommended workout</span>
+      <h2 id="recommendedModalTitle">Is today’s workout a ride or a run?</h2>
+      <p id="recommendedModalSession" class="recommended-session"></p>
+      <p id="recommendedModalContext" class="recommended-context"></p>
+      <div class="recommended-sport-options">
+        <button id="recommendedRide" class="recommended-sport-card"><strong>🚴 Build a ride</strong><span>Uses current FTP and cycling-specific intervals.</span></button>
+        <button id="recommendedRun" class="recommended-sport-card"><strong>🏃 Build a run</strong><span>Uses current threshold pace and running-specific structure.</span></button>
+      </div>
+      <button id="recommendedCancel" class="recommended-cancel">Cancel</button>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+  <author>Performance Lab</author>
+  <name>Tempo Progression</name>
+  <description>Improve sustained pace control between aerobic and threshold intensity.</description>
+  <sportType>run</sportType>
+  <durationType>time</durationType>
+  <tags><tag name="Performance Lab"/></tags>
+  <workout>
+    <Warmup Duration="600" PowerLow="0.300" PowerHigh="0.720" pace="0"/>
+    <IntervalsT Repeat="3" OnDuration="600" OffDuration="120" OnPower="0.860" OffPower="0.680" pace="0"/>
+    <Cooldown Duration="240" PowerLow="0.620" PowerHigh="0.280" pace="0"/>
+    <textevent timeoffset="900" message="Settle into rhythm. Smooth and controlled." duration="10"/>
+    <textevent timeoffset="1860" message="Stay tall, relaxed, and protect your stride." duration="10"/>
+    <textevent timeoffset="2640" message="Finish the planned work with the same form." duration="10"/>
+  </workout>
+</workout_file>

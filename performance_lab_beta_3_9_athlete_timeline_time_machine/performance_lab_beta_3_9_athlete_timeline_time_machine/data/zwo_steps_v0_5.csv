@@ -1,0 +1,454 @@
+zwo_id,zwo_file_name,zwo_workout_name,step_index,step_type,repeat_parent,start_s,end_s,duration_s,target_factor,target_power_w,target_power_low_w,target_power_high_w,target_cadence,intensity_bucket,ftp_assumed_w
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,1,SteadyState,,0.0,120.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,2,SteadyState,,120.0,240.0,120.0,0.7,131.6,131.6,131.6,,endurance,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,3,SteadyState,,240.0,360.0,120.0,0.6,112.8,112.8,112.8,,recovery,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,4,SteadyState,,360.0,480.0,120.0,0.75,141.0,141.0,141.0,,endurance,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,5,SteadyState,,480.0,540.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,6,SteadyState,,540.0,600.0,60.0,0.8,150.4,150.4,150.4,100,endurance,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,7,SteadyState,,600.0,660.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,8,SteadyState,,660.0,780.0,120.0,0.85,159.8,159.8,159.8,,endurance,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,9,Interval On,9:rep1/3,780.0,1500.0,720.0,0.92,173.0,173.0,173.0,,sweet_spot,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,10,Interval Recovery,10:rep1/3,1500.0,1680.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,11,Interval On,11:rep2/3,1680.0,2400.0,720.0,0.92,173.0,173.0,173.0,,sweet_spot,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,12,Interval Recovery,12:rep2/3,2400.0,2580.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,13,Interval On,13:rep3/3,2580.0,3300.0,720.0,0.92,173.0,173.0,173.0,,sweet_spot,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,14,Interval Recovery,14:rep3/3,3300.0,3480.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+1,M2_W1_Threshold_3x12_92.zwo,M2 W1 Threshold - 3x12 @ 92%,15,SteadyState,,3480.0,3600.0,120.0,0.5,94.0,94.0,94.0,,recovery,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,1,SteadyState,,0.0,120.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,2,SteadyState,,120.0,240.0,120.0,0.7,131.6,131.6,131.6,,endurance,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,3,SteadyState,,240.0,360.0,120.0,0.6,112.8,112.8,112.8,,recovery,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,4,SteadyState,,360.0,480.0,120.0,0.75,141.0,141.0,141.0,,endurance,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,5,SteadyState,,480.0,540.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,6,SteadyState,,540.0,600.0,60.0,0.8,150.4,150.4,150.4,100,endurance,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,7,SteadyState,,600.0,660.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,8,SteadyState,,660.0,780.0,120.0,0.85,159.8,159.8,159.8,,endurance,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,9,Interval On,9:rep1/5,780.0,960.0,180.0,1.15,216.2,216.2,216.2,95,vo2,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,10,Interval Recovery,10:rep1/5,960.0,1140.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,11,Interval On,11:rep2/5,1140.0,1320.0,180.0,1.15,216.2,216.2,216.2,95,vo2,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,12,Interval Recovery,12:rep2/5,1320.0,1500.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,13,Interval On,13:rep3/5,1500.0,1680.0,180.0,1.15,216.2,216.2,216.2,95,vo2,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,14,Interval Recovery,14:rep3/5,1680.0,1860.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,15,Interval On,15:rep4/5,1860.0,2040.0,180.0,1.15,216.2,216.2,216.2,95,vo2,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,16,Interval Recovery,16:rep4/5,2040.0,2220.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,17,Interval On,17:rep5/5,2220.0,2400.0,180.0,1.15,216.2,216.2,216.2,95,vo2,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,18,Interval Recovery,18:rep5/5,2400.0,2580.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+2,M2_W1_VO2_5x3_115.zwo,M2 W1 VO2 - 5x3 @ 115%,19,SteadyState,,2580.0,2700.0,120.0,0.5,94.0,94.0,94.0,,recovery,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,1,SteadyState,,0.0,120.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,2,SteadyState,,120.0,240.0,120.0,0.7,131.6,131.6,131.6,,endurance,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,3,SteadyState,,240.0,360.0,120.0,0.6,112.8,112.8,112.8,,recovery,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,4,SteadyState,,360.0,480.0,120.0,0.75,141.0,141.0,141.0,,endurance,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,5,SteadyState,,480.0,540.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,6,SteadyState,,540.0,600.0,60.0,0.8,150.4,150.4,150.4,100,endurance,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,7,SteadyState,,600.0,660.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,8,SteadyState,,660.0,780.0,120.0,0.85,159.8,159.8,159.8,,endurance,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,9,Interval On,9:rep1/2,780.0,1860.0,1080.0,0.93,174.8,174.8,174.8,,sweet_spot,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,10,Interval Recovery,10:rep1/2,1860.0,2100.0,240.0,0.55,103.4,103.4,103.4,,recovery,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,11,Interval On,11:rep2/2,2100.0,3180.0,1080.0,0.93,174.8,174.8,174.8,,sweet_spot,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,12,Interval Recovery,12:rep2/2,3180.0,3420.0,240.0,0.55,103.4,103.4,103.4,,recovery,188
+3,M2_W2_Threshold_2x18_93.zwo,M2 W2 Threshold - 2x18 @ 93%,13,SteadyState,,3420.0,3540.0,120.0,0.5,94.0,94.0,94.0,,recovery,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,1,SteadyState,,0.0,120.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,2,SteadyState,,120.0,240.0,120.0,0.7,131.6,131.6,131.6,,endurance,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,3,SteadyState,,240.0,360.0,120.0,0.6,112.8,112.8,112.8,,recovery,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,4,SteadyState,,360.0,480.0,120.0,0.75,141.0,141.0,141.0,,endurance,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,5,SteadyState,,480.0,540.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,6,SteadyState,,540.0,600.0,60.0,0.8,150.4,150.4,150.4,100,endurance,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,7,SteadyState,,600.0,660.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,8,SteadyState,,660.0,780.0,120.0,0.85,159.8,159.8,159.8,,endurance,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,9,Interval On,9:rep1/6,780.0,960.0,180.0,1.15,216.2,216.2,216.2,95,vo2,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,10,Interval Recovery,10:rep1/6,960.0,1080.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,11,Interval On,11:rep2/6,1080.0,1260.0,180.0,1.15,216.2,216.2,216.2,95,vo2,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,12,Interval Recovery,12:rep2/6,1260.0,1380.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,13,Interval On,13:rep3/6,1380.0,1560.0,180.0,1.15,216.2,216.2,216.2,95,vo2,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,14,Interval Recovery,14:rep3/6,1560.0,1680.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,15,Interval On,15:rep4/6,1680.0,1860.0,180.0,1.15,216.2,216.2,216.2,95,vo2,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,16,Interval Recovery,16:rep4/6,1860.0,1980.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,17,Interval On,17:rep5/6,1980.0,2160.0,180.0,1.15,216.2,216.2,216.2,95,vo2,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,18,Interval Recovery,18:rep5/6,2160.0,2280.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,19,Interval On,19:rep6/6,2280.0,2460.0,180.0,1.15,216.2,216.2,216.2,95,vo2,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,20,Interval Recovery,20:rep6/6,2460.0,2580.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+4,M2_W2_VO2_6x3_115.zwo,M2 W2 VO2 - 6x3 @ 115%,21,SteadyState,,2580.0,2700.0,120.0,0.5,94.0,94.0,94.0,,recovery,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,1,SteadyState,,0.0,120.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,2,SteadyState,,120.0,240.0,120.0,0.7,131.6,131.6,131.6,,endurance,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,3,SteadyState,,240.0,360.0,120.0,0.6,112.8,112.8,112.8,,recovery,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,4,SteadyState,,360.0,480.0,120.0,0.75,141.0,141.0,141.0,,endurance,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,5,SteadyState,,480.0,540.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,6,SteadyState,,540.0,600.0,60.0,0.8,150.4,150.4,150.4,100,endurance,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,7,SteadyState,,600.0,660.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,8,SteadyState,,660.0,780.0,120.0,0.85,159.8,159.8,159.8,,endurance,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,9,Interval On,9:rep1/2,780.0,1980.0,1200.0,0.95,178.6,178.6,178.6,,threshold,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,10,Interval Recovery,10:rep1/2,1980.0,2280.0,300.0,0.55,103.4,103.4,103.4,,recovery,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,11,Interval On,11:rep2/2,2280.0,3480.0,1200.0,0.95,178.6,178.6,178.6,,threshold,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,12,Interval Recovery,12:rep2/2,3480.0,3780.0,300.0,0.55,103.4,103.4,103.4,,recovery,188
+5,M2_W3_Threshold_2x20_95.zwo,M2 W3 Threshold - 2x20 @ 95%,13,SteadyState,,3780.0,3900.0,120.0,0.5,94.0,94.0,94.0,,recovery,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,1,SteadyState,,0.0,120.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,2,SteadyState,,120.0,240.0,120.0,0.7,131.6,131.6,131.6,,endurance,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,3,SteadyState,,240.0,360.0,120.0,0.6,112.8,112.8,112.8,,recovery,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,4,SteadyState,,360.0,480.0,120.0,0.75,141.0,141.0,141.0,,endurance,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,5,SteadyState,,480.0,540.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,6,SteadyState,,540.0,600.0,60.0,0.8,150.4,150.4,150.4,100,endurance,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,7,SteadyState,,600.0,660.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,8,SteadyState,,660.0,780.0,120.0,0.85,159.8,159.8,159.8,,endurance,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,9,Interval On,9:rep1/5,780.0,1020.0,240.0,1.15,216.2,216.2,216.2,95,vo2,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,10,Interval Recovery,10:rep1/5,1020.0,1200.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,11,Interval On,11:rep2/5,1200.0,1440.0,240.0,1.15,216.2,216.2,216.2,95,vo2,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,12,Interval Recovery,12:rep2/5,1440.0,1620.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,13,Interval On,13:rep3/5,1620.0,1860.0,240.0,1.15,216.2,216.2,216.2,95,vo2,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,14,Interval Recovery,14:rep3/5,1860.0,2040.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,15,Interval On,15:rep4/5,2040.0,2280.0,240.0,1.15,216.2,216.2,216.2,95,vo2,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,16,Interval Recovery,16:rep4/5,2280.0,2460.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,17,Interval On,17:rep5/5,2460.0,2700.0,240.0,1.15,216.2,216.2,216.2,95,vo2,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,18,Interval Recovery,18:rep5/5,2700.0,2880.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+6,M2_W3_VO2_5x4_115.zwo,M2 W3 VO2 - 5x4 @ 115%,19,SteadyState,,2880.0,3000.0,120.0,0.5,94.0,94.0,94.0,,recovery,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,1,SteadyState,,0.0,120.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,2,SteadyState,,120.0,240.0,120.0,0.7,131.6,131.6,131.6,,endurance,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,3,SteadyState,,240.0,360.0,120.0,0.6,112.8,112.8,112.8,,recovery,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,4,SteadyState,,360.0,480.0,120.0,0.75,141.0,141.0,141.0,,endurance,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,5,SteadyState,,480.0,540.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,6,SteadyState,,540.0,600.0,60.0,0.8,150.4,150.4,150.4,100,endurance,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,7,SteadyState,,600.0,660.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,8,SteadyState,,660.0,780.0,120.0,0.85,159.8,159.8,159.8,,endurance,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,9,Interval On,9:rep1/2,780.0,1500.0,720.0,0.9,169.2,169.2,169.2,,sweet_spot,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,10,Interval Recovery,10:rep1/2,1500.0,1680.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,11,Interval On,11:rep2/2,1680.0,2400.0,720.0,0.9,169.2,169.2,169.2,,sweet_spot,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,12,Interval Recovery,12:rep2/2,2400.0,2580.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,13,SteadyState,,2580.0,3180.0,600.0,0.65,122.2,122.2,122.2,,endurance,188
+7,M2_W4_Threshold_Deload_2x12_90.zwo,M2 W4 Threshold Deload - 2x12 @ 90%,14,SteadyState,,3180.0,3300.0,120.0,0.5,94.0,94.0,94.0,,recovery,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,1,SteadyState,,0.0,120.0,120.0,0.55,103.4,103.4,103.4,,recovery,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,2,SteadyState,,120.0,240.0,120.0,0.7,131.6,131.6,131.6,,endurance,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,3,SteadyState,,240.0,360.0,120.0,0.6,112.8,112.8,112.8,,recovery,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,4,SteadyState,,360.0,480.0,120.0,0.75,141.0,141.0,141.0,,endurance,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,5,SteadyState,,480.0,540.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,6,SteadyState,,540.0,600.0,60.0,0.8,150.4,150.4,150.4,100,endurance,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,7,SteadyState,,600.0,660.0,60.0,0.6,112.8,112.8,112.8,100,recovery,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,8,SteadyState,,660.0,780.0,120.0,0.85,159.8,159.8,159.8,,endurance,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,9,Interval On,9:rep1/4,780.0,900.0,120.0,1.15,216.2,216.2,216.2,95,vo2,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,10,Interval Recovery,10:rep1/4,900.0,1080.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,11,Interval On,11:rep2/4,1080.0,1200.0,120.0,1.15,216.2,216.2,216.2,95,vo2,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,12,Interval Recovery,12:rep2/4,1200.0,1380.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,13,Interval On,13:rep3/4,1380.0,1500.0,120.0,1.15,216.2,216.2,216.2,95,vo2,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,14,Interval Recovery,14:rep3/4,1500.0,1680.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,15,Interval On,15:rep4/4,1680.0,1800.0,120.0,1.15,216.2,216.2,216.2,95,vo2,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,16,Interval Recovery,16:rep4/4,1800.0,1980.0,180.0,0.55,103.4,103.4,103.4,,recovery,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,17,SteadyState,,1980.0,2880.0,900.0,0.65,122.2,122.2,122.2,,endurance,188
+8,M2_W4_VO2_Deload_4x2_115.zwo,M2 W4 VO2 Deload - 4x2 @ 115%,18,SteadyState,,2880.0,3000.0,120.0,0.5,94.0,94.0,94.0,,recovery,188
+9,M3_W1_SweetSpot_Prompted.zwo,M3_W1_SweetSpot,1,SteadyState,,0.0,180.0,180.0,0.35350001,70.0,70.0,70.0,,recovery,198
+9,M3_W1_SweetSpot_Prompted.zwo,M3_W1_SweetSpot,2,SteadyState,,180.0,360.0,180.0,0.45449999,90.0,90.0,90.0,,recovery,198
+9,M3_W1_SweetSpot_Prompted.zwo,M3_W1_SweetSpot,3,SteadyState,,360.0,540.0,180.0,0.55559999,110.0,110.0,110.0,,recovery,198
+9,M3_W1_SweetSpot_Prompted.zwo,M3_W1_SweetSpot,4,SteadyState,,540.0,600.0,60.0,0.60610002,120.0,120.0,120.0,,recovery,198
+9,M3_W1_SweetSpot_Prompted.zwo,M3_W1_SweetSpot,5,FreeRide,,600.0,660.0,60.0,,,,,,free,198
+9,M3_W1_SweetSpot_Prompted.zwo,M3_W1_SweetSpot,6,SteadyState,,660.0,720.0,60.0,0.35350001,70.0,70.0,70.0,,recovery,198
+9,M3_W1_SweetSpot_Prompted.zwo,M3_W1_SweetSpot,7,SteadyState,,720.0,1920.0,1200.0,0.89899999,178.0,178.0,178.0,,sweet_spot,198
+9,M3_W1_SweetSpot_Prompted.zwo,M3_W1_SweetSpot,8,SteadyState,,1920.0,2220.0,300.0,0.50510001,100.0,100.0,100.0,,recovery,198
+9,M3_W1_SweetSpot_Prompted.zwo,M3_W1_SweetSpot,9,SteadyState,,2220.0,3420.0,1200.0,0.89899999,178.0,178.0,178.0,,sweet_spot,198
+9,M3_W1_SweetSpot_Prompted.zwo,M3_W1_SweetSpot,10,SteadyState,,3420.0,3480.0,60.0,0.50510001,100.0,100.0,100.0,,recovery,198
+9,M3_W1_SweetSpot_Prompted.zwo,M3_W1_SweetSpot,11,SteadyState,,3480.0,3540.0,60.0,0.40400001,80.0,80.0,80.0,,recovery,198
+9,M3_W1_SweetSpot_Prompted.zwo,M3_W1_SweetSpot,12,SteadyState,,3540.0,3600.0,60.0,0.303,60.0,60.0,60.0,,recovery,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,1,SteadyState,,0.0,180.0,180.0,0.35350001,70.0,70.0,70.0,,recovery,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,2,SteadyState,,180.0,360.0,180.0,0.45449999,90.0,90.0,90.0,,recovery,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,3,SteadyState,,360.0,540.0,180.0,0.55559999,110.0,110.0,110.0,,recovery,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,4,SteadyState,,540.0,600.0,60.0,0.60610002,120.0,120.0,120.0,,recovery,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,5,FreeRide,,600.0,660.0,60.0,,,,,,free,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,6,SteadyState,,660.0,720.0,60.0,0.35350001,70.0,70.0,70.0,,recovery,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,7,SteadyState,,720.0,1320.0,600.0,0.94950002,188.0,188.0,188.0,,threshold,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,8,SteadyState,,1320.0,1620.0,300.0,0.50510001,100.0,100.0,100.0,,recovery,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,9,SteadyState,,1620.0,2220.0,600.0,0.94950002,188.0,188.0,188.0,,threshold,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,10,SteadyState,,2220.0,2520.0,300.0,0.50510001,100.0,100.0,100.0,,recovery,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,11,SteadyState,,2520.0,3120.0,600.0,0.94950002,188.0,188.0,188.0,,threshold,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,12,SteadyState,,3120.0,3180.0,60.0,0.50510001,100.0,100.0,100.0,,recovery,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,13,SteadyState,,3180.0,3240.0,60.0,0.40400001,80.0,80.0,80.0,,recovery,198
+10,M3_W1_Threshold_Prompted.zwo,M3_W1_Threshold,14,SteadyState,,3240.0,3300.0,60.0,0.303,60.0,60.0,60.0,,recovery,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,1,SteadyState,,0.0,180.0,180.0,0.35350001,70.0,70.0,70.0,,recovery,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,2,SteadyState,,180.0,360.0,180.0,0.45449999,90.0,90.0,90.0,,recovery,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,3,SteadyState,,360.0,540.0,180.0,0.55559999,110.0,110.0,110.0,,recovery,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,4,SteadyState,,540.0,600.0,60.0,0.60610002,120.0,120.0,120.0,,recovery,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,5,FreeRide,,600.0,660.0,60.0,,,,,,free,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,6,SteadyState,,660.0,720.0,60.0,0.35350001,70.0,70.0,70.0,,recovery,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,7,SteadyState,,720.0,960.0,240.0,1.1515,228.0,228.0,228.0,,vo2,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,8,SteadyState,,960.0,1200.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,9,SteadyState,,1200.0,1440.0,240.0,1.1515,228.0,228.0,228.0,,vo2,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,10,SteadyState,,1440.0,1680.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,11,SteadyState,,1680.0,1920.0,240.0,1.1515,228.0,228.0,228.0,,vo2,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,12,SteadyState,,1920.0,2160.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,13,SteadyState,,2160.0,2400.0,240.0,1.1515,228.0,228.0,228.0,,vo2,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,14,SteadyState,,2400.0,2460.0,60.0,0.50510001,100.0,100.0,100.0,,recovery,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,15,SteadyState,,2460.0,2520.0,60.0,0.40400001,80.0,80.0,80.0,,recovery,198
+11,M3_W1_VO2_Prompted.zwo,M3_W1_VO2,16,SteadyState,,2520.0,2580.0,60.0,0.303,60.0,60.0,60.0,,recovery,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,1,SteadyState,,0.0,180.0,180.0,0.35350001,70.0,70.0,70.0,,recovery,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,2,SteadyState,,180.0,360.0,180.0,0.45449999,90.0,90.0,90.0,,recovery,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,3,SteadyState,,360.0,540.0,180.0,0.55559999,110.0,110.0,110.0,,recovery,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,4,SteadyState,,540.0,600.0,60.0,0.60610002,120.0,120.0,120.0,,recovery,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,5,FreeRide,,600.0,660.0,60.0,,,,,,free,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,6,SteadyState,,660.0,720.0,60.0,0.35350001,70.0,70.0,70.0,,recovery,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,7,SteadyState,,720.0,1620.0,900.0,0.89899999,178.0,178.0,178.0,,sweet_spot,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,8,SteadyState,,1620.0,1920.0,300.0,0.50510001,100.0,100.0,100.0,,recovery,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,9,SteadyState,,1920.0,2820.0,900.0,0.89899999,178.0,178.0,178.0,,sweet_spot,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,10,SteadyState,,2820.0,3120.0,300.0,0.50510001,100.0,100.0,100.0,,recovery,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,11,SteadyState,,3120.0,4020.0,900.0,0.89899999,178.0,178.0,178.0,,sweet_spot,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,12,SteadyState,,4020.0,4080.0,60.0,0.50510001,100.0,100.0,100.0,,recovery,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,13,SteadyState,,4080.0,4140.0,60.0,0.40400001,80.0,80.0,80.0,,recovery,198
+12,M3_W2_SweetSpot_Prompted.zwo,M3_W2_SweetSpot,14,SteadyState,,4140.0,4200.0,60.0,0.303,60.0,60.0,60.0,,recovery,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,1,SteadyState,,0.0,180.0,180.0,0.35350001,70.0,70.0,70.0,,recovery,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,2,SteadyState,,180.0,360.0,180.0,0.45449999,90.0,90.0,90.0,,recovery,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,3,SteadyState,,360.0,540.0,180.0,0.55559999,110.0,110.0,110.0,,recovery,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,4,SteadyState,,540.0,600.0,60.0,0.60610002,120.0,120.0,120.0,,recovery,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,5,FreeRide,,600.0,660.0,60.0,,,,,,free,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,6,SteadyState,,660.0,720.0,60.0,0.35350001,70.0,70.0,70.0,,recovery,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,7,SteadyState,,720.0,1440.0,720.0,0.94950002,188.0,188.0,188.0,,threshold,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,8,SteadyState,,1440.0,1740.0,300.0,0.50510001,100.0,100.0,100.0,,recovery,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,9,SteadyState,,1740.0,2460.0,720.0,0.94950002,188.0,188.0,188.0,,threshold,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,10,SteadyState,,2460.0,2760.0,300.0,0.50510001,100.0,100.0,100.0,,recovery,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,11,SteadyState,,2760.0,3480.0,720.0,0.94950002,188.0,188.0,188.0,,threshold,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,12,SteadyState,,3480.0,3540.0,60.0,0.50510001,100.0,100.0,100.0,,recovery,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,13,SteadyState,,3540.0,3600.0,60.0,0.40400001,80.0,80.0,80.0,,recovery,198
+13,M3_W2_Threshold_Prompted.zwo,M3_W2_Threshold,14,SteadyState,,3600.0,3660.0,60.0,0.303,60.0,60.0,60.0,,recovery,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,1,SteadyState,,0.0,180.0,180.0,0.35350001,70.0,70.0,70.0,,recovery,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,2,SteadyState,,180.0,360.0,180.0,0.45449999,90.0,90.0,90.0,,recovery,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,3,SteadyState,,360.0,540.0,180.0,0.55559999,110.0,110.0,110.0,,recovery,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,4,SteadyState,,540.0,600.0,60.0,0.60610002,120.0,120.0,120.0,,recovery,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,5,FreeRide,,600.0,660.0,60.0,,,,,,free,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,6,SteadyState,,660.0,720.0,60.0,0.35350001,70.0,70.0,70.0,,recovery,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,7,SteadyState,,720.0,960.0,240.0,1.1515,228.0,228.0,228.0,,vo2,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,8,SteadyState,,960.0,1200.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,9,SteadyState,,1200.0,1440.0,240.0,1.1515,228.0,228.0,228.0,,vo2,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,10,SteadyState,,1440.0,1680.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,11,SteadyState,,1680.0,1920.0,240.0,1.1515,228.0,228.0,228.0,,vo2,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,12,SteadyState,,1920.0,2160.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,13,SteadyState,,2160.0,2400.0,240.0,1.1515,228.0,228.0,228.0,,vo2,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,14,SteadyState,,2400.0,2640.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,15,SteadyState,,2640.0,2880.0,240.0,1.1515,228.0,228.0,228.0,,vo2,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,16,SteadyState,,2880.0,2940.0,60.0,0.50510001,100.0,100.0,100.0,,recovery,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,17,SteadyState,,2940.0,3000.0,60.0,0.40400001,80.0,80.0,80.0,,recovery,198
+14,M3_W2_VO2_Prompted.zwo,M3_W2_VO2,18,SteadyState,,3000.0,3060.0,60.0,0.303,60.0,60.0,60.0,,recovery,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,1,SteadyState,,0.0,180.0,180.0,0.35350001,70.0,70.0,70.0,,recovery,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,2,SteadyState,,180.0,360.0,180.0,0.45449999,90.0,90.0,90.0,,recovery,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,3,SteadyState,,360.0,540.0,180.0,0.55559999,110.0,110.0,110.0,,recovery,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,4,SteadyState,,540.0,600.0,60.0,0.60610002,120.0,120.0,120.0,,recovery,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,5,FreeRide,,600.0,660.0,60.0,,,,,,free,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,6,SteadyState,,660.0,720.0,60.0,0.35350001,70.0,70.0,70.0,,recovery,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,7,SteadyState,,720.0,1920.0,1200.0,0.89899999,178.0,178.0,178.0,,sweet_spot,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,8,SteadyState,,1920.0,2220.0,300.0,0.50510001,100.0,100.0,100.0,,recovery,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,9,SteadyState,,2220.0,3420.0,1200.0,0.89899999,178.0,178.0,178.0,,sweet_spot,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,10,SteadyState,,3420.0,3720.0,300.0,0.50510001,100.0,100.0,100.0,,recovery,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,11,SteadyState,,3720.0,4920.0,1200.0,0.89899999,178.0,178.0,178.0,,sweet_spot,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,12,SteadyState,,4920.0,4980.0,60.0,0.50510001,100.0,100.0,100.0,,recovery,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,13,SteadyState,,4980.0,5040.0,60.0,0.40400001,80.0,80.0,80.0,,recovery,198
+15,M3_W3_SweetSpot_Prompted.zwo,M3_W3_SweetSpot,14,SteadyState,,5040.0,5100.0,60.0,0.303,60.0,60.0,60.0,,recovery,198
+16,M3_W3_Threshold_Prompted.zwo,M3_W3_Threshold,1,SteadyState,,0.0,180.0,180.0,0.35350001,70.0,70.0,70.0,,recovery,198
+16,M3_W3_Threshold_Prompted.zwo,M3_W3_Threshold,2,SteadyState,,180.0,360.0,180.0,0.45449999,90.0,90.0,90.0,,recovery,198
+16,M3_W3_Threshold_Prompted.zwo,M3_W3_Threshold,3,SteadyState,,360.0,540.0,180.0,0.55559999,110.0,110.0,110.0,,recovery,198
+16,M3_W3_Threshold_Prompted.zwo,M3_W3_Threshold,4,SteadyState,,540.0,600.0,60.0,0.60610002,120.0,120.0,120.0,,recovery,198
+16,M3_W3_Threshold_Prompted.zwo,M3_W3_Threshold,5,FreeRide,,600.0,660.0,60.0,,,,,,free,198
+16,M3_W3_Threshold_Prompted.zwo,M3_W3_Threshold,6,SteadyState,,660.0,720.0,60.0,0.35350001,70.0,70.0,70.0,,recovery,198
+16,M3_W3_Threshold_Prompted.zwo,M3_W3_Threshold,7,SteadyState,,720.0,1920.0,1200.0,0.94950002,188.0,188.0,188.0,,threshold,198
+16,M3_W3_Threshold_Prompted.zwo,M3_W3_Threshold,8,SteadyState,,1920.0,2220.0,300.0,0.50510001,100.0,100.0,100.0,,recovery,198
+16,M3_W3_Threshold_Prompted.zwo,M3_W3_Threshold,9,SteadyState,,2220.0,3420.0,1200.0,0.94950002,188.0,188.0,188.0,,threshold,198
+16,M3_W3_Threshold_Prompted.zwo,M3_W3_Threshold,10,SteadyState,,3420.0,3480.0,60.0,0.50510001,100.0,100.0,100.0,,recovery,198
+16,M3_W3_Threshold_Prompted.zwo,M3_W3_Threshold,11,SteadyState,,3480.0,3540.0,60.0,0.40400001,80.0,80.0,80.0,,recovery,198
+16,M3_W3_Threshold_Prompted.zwo,M3_W3_Threshold,12,SteadyState,,3540.0,3600.0,60.0,0.303,60.0,60.0,60.0,,recovery,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,1,SteadyState,,0.0,180.0,180.0,0.35350001,70.0,70.0,70.0,,recovery,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,2,SteadyState,,180.0,360.0,180.0,0.45449999,90.0,90.0,90.0,,recovery,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,3,SteadyState,,360.0,540.0,180.0,0.55559999,110.0,110.0,110.0,,recovery,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,4,SteadyState,,540.0,600.0,60.0,0.60610002,120.0,120.0,120.0,,recovery,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,5,FreeRide,,600.0,660.0,60.0,,,,,,free,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,6,SteadyState,,660.0,720.0,60.0,0.35350001,70.0,70.0,70.0,,recovery,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,7,SteadyState,,720.0,1020.0,300.0,1.1515,228.0,228.0,228.0,,vo2,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,8,SteadyState,,1020.0,1260.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,9,SteadyState,,1260.0,1560.0,300.0,1.1515,228.0,228.0,228.0,,vo2,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,10,SteadyState,,1560.0,1800.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,11,SteadyState,,1800.0,2100.0,300.0,1.1515,228.0,228.0,228.0,,vo2,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,12,SteadyState,,2100.0,2340.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,13,SteadyState,,2340.0,2640.0,300.0,1.1515,228.0,228.0,228.0,,vo2,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,14,SteadyState,,2640.0,2880.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,15,SteadyState,,2880.0,3180.0,300.0,1.1515,228.0,228.0,228.0,,vo2,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,16,SteadyState,,3180.0,3240.0,60.0,0.50510001,100.0,100.0,100.0,,recovery,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,17,SteadyState,,3240.0,3300.0,60.0,0.40400001,80.0,80.0,80.0,,recovery,198
+17,M3_W3_VO2_Prompted.zwo,M3_W3_VO2,18,SteadyState,,3300.0,3360.0,60.0,0.303,60.0,60.0,60.0,,recovery,198
+18,M3_W4_SweetSpot_Prompted.zwo,M3_W4_SweetSpot,1,SteadyState,,0.0,180.0,180.0,0.35350001,70.0,70.0,70.0,,recovery,198
+18,M3_W4_SweetSpot_Prompted.zwo,M3_W4_SweetSpot,2,SteadyState,,180.0,360.0,180.0,0.45449999,90.0,90.0,90.0,,recovery,198
+18,M3_W4_SweetSpot_Prompted.zwo,M3_W4_SweetSpot,3,SteadyState,,360.0,540.0,180.0,0.55559999,110.0,110.0,110.0,,recovery,198
+18,M3_W4_SweetSpot_Prompted.zwo,M3_W4_SweetSpot,4,SteadyState,,540.0,600.0,60.0,0.60610002,120.0,120.0,120.0,,recovery,198
+18,M3_W4_SweetSpot_Prompted.zwo,M3_W4_SweetSpot,5,FreeRide,,600.0,660.0,60.0,,,,,,free,198
+18,M3_W4_SweetSpot_Prompted.zwo,M3_W4_SweetSpot,6,SteadyState,,660.0,720.0,60.0,0.35350001,70.0,70.0,70.0,,recovery,198
+18,M3_W4_SweetSpot_Prompted.zwo,M3_W4_SweetSpot,7,SteadyState,,720.0,1440.0,720.0,0.87879997,174.0,174.0,174.0,,sweet_spot,198
+18,M3_W4_SweetSpot_Prompted.zwo,M3_W4_SweetSpot,8,SteadyState,,1440.0,1740.0,300.0,0.50510001,100.0,100.0,100.0,,recovery,198
+18,M3_W4_SweetSpot_Prompted.zwo,M3_W4_SweetSpot,9,SteadyState,,1740.0,2460.0,720.0,0.87879997,174.0,174.0,174.0,,sweet_spot,198
+18,M3_W4_SweetSpot_Prompted.zwo,M3_W4_SweetSpot,10,SteadyState,,2460.0,2520.0,60.0,0.50510001,100.0,100.0,100.0,,recovery,198
+18,M3_W4_SweetSpot_Prompted.zwo,M3_W4_SweetSpot,11,SteadyState,,2520.0,2580.0,60.0,0.40400001,80.0,80.0,80.0,,recovery,198
+18,M3_W4_SweetSpot_Prompted.zwo,M3_W4_SweetSpot,12,SteadyState,,2580.0,2640.0,60.0,0.303,60.0,60.0,60.0,,recovery,198
+19,M3_W4_Threshold_Prompted.zwo,M3_W4_Threshold,1,SteadyState,,0.0,180.0,180.0,0.35350001,70.0,70.0,70.0,,recovery,198
+19,M3_W4_Threshold_Prompted.zwo,M3_W4_Threshold,2,SteadyState,,180.0,360.0,180.0,0.45449999,90.0,90.0,90.0,,recovery,198
+19,M3_W4_Threshold_Prompted.zwo,M3_W4_Threshold,3,SteadyState,,360.0,540.0,180.0,0.55559999,110.0,110.0,110.0,,recovery,198
+19,M3_W4_Threshold_Prompted.zwo,M3_W4_Threshold,4,SteadyState,,540.0,600.0,60.0,0.60610002,120.0,120.0,120.0,,recovery,198
+19,M3_W4_Threshold_Prompted.zwo,M3_W4_Threshold,5,FreeRide,,600.0,660.0,60.0,,,,,,free,198
+19,M3_W4_Threshold_Prompted.zwo,M3_W4_Threshold,6,SteadyState,,660.0,720.0,60.0,0.35350001,70.0,70.0,70.0,,recovery,198
+19,M3_W4_Threshold_Prompted.zwo,M3_W4_Threshold,7,SteadyState,,720.0,1200.0,480.0,0.9192,182.0,182.0,182.0,,sweet_spot,198
+19,M3_W4_Threshold_Prompted.zwo,M3_W4_Threshold,8,SteadyState,,1200.0,1500.0,300.0,0.50510001,100.0,100.0,100.0,,recovery,198
+19,M3_W4_Threshold_Prompted.zwo,M3_W4_Threshold,9,SteadyState,,1500.0,1980.0,480.0,0.9192,182.0,182.0,182.0,,sweet_spot,198
+19,M3_W4_Threshold_Prompted.zwo,M3_W4_Threshold,10,SteadyState,,1980.0,2040.0,60.0,0.50510001,100.0,100.0,100.0,,recovery,198
+19,M3_W4_Threshold_Prompted.zwo,M3_W4_Threshold,11,SteadyState,,2040.0,2100.0,60.0,0.40400001,80.0,80.0,80.0,,recovery,198
+19,M3_W4_Threshold_Prompted.zwo,M3_W4_Threshold,12,SteadyState,,2100.0,2160.0,60.0,0.303,60.0,60.0,60.0,,recovery,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,1,SteadyState,,0.0,180.0,180.0,0.35350001,70.0,70.0,70.0,,recovery,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,2,SteadyState,,180.0,360.0,180.0,0.45449999,90.0,90.0,90.0,,recovery,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,3,SteadyState,,360.0,540.0,180.0,0.55559999,110.0,110.0,110.0,,recovery,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,4,SteadyState,,540.0,600.0,60.0,0.60610002,120.0,120.0,120.0,,recovery,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,5,FreeRide,,600.0,660.0,60.0,,,,,,free,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,6,SteadyState,,660.0,720.0,60.0,0.35350001,70.0,70.0,70.0,,recovery,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,7,SteadyState,,720.0,900.0,180.0,1.101,218.0,218.0,218.0,,vo2,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,8,SteadyState,,900.0,1140.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,9,SteadyState,,1140.0,1320.0,180.0,1.101,218.0,218.0,218.0,,vo2,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,10,SteadyState,,1320.0,1560.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,11,SteadyState,,1560.0,1740.0,180.0,1.101,218.0,218.0,218.0,,vo2,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,12,SteadyState,,1740.0,1980.0,240.0,0.50510001,100.0,100.0,100.0,,recovery,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,13,SteadyState,,1980.0,2160.0,180.0,1.101,218.0,218.0,218.0,,vo2,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,14,SteadyState,,2160.0,2220.0,60.0,0.50510001,100.0,100.0,100.0,,recovery,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,15,SteadyState,,2220.0,2280.0,60.0,0.40400001,80.0,80.0,80.0,,recovery,198
+20,M3_W4_VO2_Prompted.zwo,M3_W4_VO2,16,SteadyState,,2280.0,2340.0,60.0,0.303,60.0,60.0,60.0,,recovery,198
+21,THR_1_2x20.zwo.txt,THR 1 - 2x20,1,Warmup,,0.0,420.0,420.0,0.625,100.0,80.0,120.0,,recovery,160
+21,THR_1_2x20.zwo.txt,THR 1 - 2x20,2,Interval On,2:rep1/2,420.0,1620.0,1200.0,0.95,152.0,152.0,152.0,,threshold,160
+21,THR_1_2x20.zwo.txt,THR 1 - 2x20,3,Interval Recovery,3:rep1/2,1620.0,1920.0,300.0,0.6,96.0,96.0,96.0,,recovery,160
+21,THR_1_2x20.zwo.txt,THR 1 - 2x20,4,Interval On,4:rep2/2,1920.0,3120.0,1200.0,0.95,152.0,152.0,152.0,,threshold,160
+21,THR_1_2x20.zwo.txt,THR 1 - 2x20,5,Interval Recovery,5:rep2/2,3120.0,3420.0,300.0,0.6,96.0,96.0,96.0,,recovery,160
+21,THR_1_2x20.zwo.txt,THR 1 - 2x20,6,Cooldown,,3420.0,3840.0,420.0,0.5,80.0,96.0,64.0,,recovery,160
+22,THR_2_OverUnders.zwo.txt,THR 2 - Over Unders,1,Warmup,,0.0,420.0,420.0,0.625,100.0,80.0,120.0,,recovery,160
+22,THR_2_OverUnders.zwo.txt,THR 2 - Over Unders,2,Interval On,2:rep1/3,420.0,660.0,240.0,1.05,168.0,168.0,168.0,,threshold,160
+22,THR_2_OverUnders.zwo.txt,THR 2 - Over Unders,3,Interval Recovery,3:rep1/3,660.0,900.0,240.0,0.95,152.0,152.0,152.0,,threshold,160
+22,THR_2_OverUnders.zwo.txt,THR 2 - Over Unders,4,Interval On,4:rep2/3,900.0,1140.0,240.0,1.05,168.0,168.0,168.0,,threshold,160
+22,THR_2_OverUnders.zwo.txt,THR 2 - Over Unders,5,Interval Recovery,5:rep2/3,1140.0,1380.0,240.0,0.95,152.0,152.0,152.0,,threshold,160
+22,THR_2_OverUnders.zwo.txt,THR 2 - Over Unders,6,Interval On,6:rep3/3,1380.0,1620.0,240.0,1.05,168.0,168.0,168.0,,threshold,160
+22,THR_2_OverUnders.zwo.txt,THR 2 - Over Unders,7,Interval Recovery,7:rep3/3,1620.0,1860.0,240.0,0.95,152.0,152.0,152.0,,threshold,160
+22,THR_2_OverUnders.zwo.txt,THR 2 - Over Unders,8,SteadyState,,1860.0,2220.0,360.0,0.6,96.0,96.0,96.0,,recovery,160
+22,THR_2_OverUnders.zwo.txt,THR 2 - Over Unders,9,Cooldown,,2220.0,2640.0,420.0,0.5,80.0,96.0,64.0,,recovery,160
+23,THR_3_3x15.zwo.txt,THR 3 - 3x15,1,Warmup,,0.0,420.0,420.0,0.625,100.0,80.0,120.0,,recovery,160
+23,THR_3_3x15.zwo.txt,THR 3 - 3x15,2,Interval On,2:rep1/3,420.0,1320.0,900.0,0.98,156.8,156.8,156.8,,threshold,160
+23,THR_3_3x15.zwo.txt,THR 3 - 3x15,3,Interval Recovery,3:rep1/3,1320.0,1620.0,300.0,0.6,96.0,96.0,96.0,,recovery,160
+23,THR_3_3x15.zwo.txt,THR 3 - 3x15,4,Interval On,4:rep2/3,1620.0,2520.0,900.0,0.98,156.8,156.8,156.8,,threshold,160
+23,THR_3_3x15.zwo.txt,THR 3 - 3x15,5,Interval Recovery,5:rep2/3,2520.0,2820.0,300.0,0.6,96.0,96.0,96.0,,recovery,160
+23,THR_3_3x15.zwo.txt,THR 3 - 3x15,6,Interval On,6:rep3/3,2820.0,3720.0,900.0,0.98,156.8,156.8,156.8,,threshold,160
+23,THR_3_3x15.zwo.txt,THR 3 - 3x15,7,Interval Recovery,7:rep3/3,3720.0,4020.0,300.0,0.6,96.0,96.0,96.0,,recovery,160
+23,THR_3_3x15.zwo.txt,THR 3 - 3x15,8,Cooldown,,4020.0,4440.0,420.0,0.5,80.0,96.0,64.0,,recovery,160
+24,THR_4_SweetSpot.zwo.txt,THR 4 - Sweet Spot,1,Warmup,,0.0,420.0,420.0,0.625,100.0,80.0,120.0,,recovery,160
+24,THR_4_SweetSpot.zwo.txt,THR 4 - Sweet Spot,2,Interval On,2:rep1/4,420.0,1020.0,600.0,0.91520315,146.4,146.4,146.4,,sweet_spot,160
+24,THR_4_SweetSpot.zwo.txt,THR 4 - Sweet Spot,3,Interval Recovery,3:rep1/4,1020.0,1200.0,180.0,0.60000002,96.0,96.0,96.0,,recovery,160
+24,THR_4_SweetSpot.zwo.txt,THR 4 - Sweet Spot,4,Interval On,4:rep2/4,1200.0,1800.0,600.0,0.91520315,146.4,146.4,146.4,,sweet_spot,160
+24,THR_4_SweetSpot.zwo.txt,THR 4 - Sweet Spot,5,Interval Recovery,5:rep2/4,1800.0,1980.0,180.0,0.60000002,96.0,96.0,96.0,,recovery,160
+24,THR_4_SweetSpot.zwo.txt,THR 4 - Sweet Spot,6,Interval On,6:rep3/4,1980.0,2580.0,600.0,0.91520315,146.4,146.4,146.4,,sweet_spot,160
+24,THR_4_SweetSpot.zwo.txt,THR 4 - Sweet Spot,7,Interval Recovery,7:rep3/4,2580.0,2760.0,180.0,0.60000002,96.0,96.0,96.0,,recovery,160
+24,THR_4_SweetSpot.zwo.txt,THR 4 - Sweet Spot,8,Interval On,8:rep4/4,2760.0,3360.0,600.0,0.91520315,146.4,146.4,146.4,,sweet_spot,160
+24,THR_4_SweetSpot.zwo.txt,THR 4 - Sweet Spot,9,Interval Recovery,9:rep4/4,3360.0,3540.0,180.0,0.60000002,96.0,96.0,96.0,,recovery,160
+24,THR_4_SweetSpot.zwo.txt,THR 4 - Sweet Spot,10,Cooldown,,3540.0,3960.0,420.0,0.500000015,80.0,96.0,64.0,,recovery,160
+25,VO2_1_5x4.zwo.txt,VO2 1 - 5x4,1,Warmup,,0.0,480.0,480.0,0.65,104.0,80.0,128.0,,endurance,160
+25,VO2_1_5x4.zwo.txt,VO2 1 - 5x4,2,Interval On,2:rep1/5,480.0,720.0,240.0,1.12,179.2,179.2,179.2,,vo2,160
+25,VO2_1_5x4.zwo.txt,VO2 1 - 5x4,3,Interval Recovery,3:rep1/5,720.0,960.0,240.0,0.6,96.0,96.0,96.0,,recovery,160
+25,VO2_1_5x4.zwo.txt,VO2 1 - 5x4,4,Interval On,4:rep2/5,960.0,1200.0,240.0,1.12,179.2,179.2,179.2,,vo2,160
+25,VO2_1_5x4.zwo.txt,VO2 1 - 5x4,5,Interval Recovery,5:rep2/5,1200.0,1440.0,240.0,0.6,96.0,96.0,96.0,,recovery,160
+25,VO2_1_5x4.zwo.txt,VO2 1 - 5x4,6,Interval On,6:rep3/5,1440.0,1680.0,240.0,1.12,179.2,179.2,179.2,,vo2,160
+25,VO2_1_5x4.zwo.txt,VO2 1 - 5x4,7,Interval Recovery,7:rep3/5,1680.0,1920.0,240.0,0.6,96.0,96.0,96.0,,recovery,160
+25,VO2_1_5x4.zwo.txt,VO2 1 - 5x4,8,Interval On,8:rep4/5,1920.0,2160.0,240.0,1.12,179.2,179.2,179.2,,vo2,160
+25,VO2_1_5x4.zwo.txt,VO2 1 - 5x4,9,Interval Recovery,9:rep4/5,2160.0,2400.0,240.0,0.6,96.0,96.0,96.0,,recovery,160
+25,VO2_1_5x4.zwo.txt,VO2 1 - 5x4,10,Interval On,10:rep5/5,2400.0,2640.0,240.0,1.12,179.2,179.2,179.2,,vo2,160
+25,VO2_1_5x4.zwo.txt,VO2 1 - 5x4,11,Interval Recovery,11:rep5/5,2640.0,2880.0,240.0,0.6,96.0,96.0,96.0,,recovery,160
+25,VO2_1_5x4.zwo.txt,VO2 1 - 5x4,12,Cooldown,,2880.0,3300.0,420.0,0.5,80.0,96.0,64.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,1,Warmup,,0.0,480.0,480.0,0.65,104.0,80.0,128.0,,endurance,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,2,Interval On,2:rep1/20,480.0,510.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,3,Interval Recovery,3:rep1/20,510.0,540.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,4,Interval On,4:rep2/20,540.0,570.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,5,Interval Recovery,5:rep2/20,570.0,600.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,6,Interval On,6:rep3/20,600.0,630.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,7,Interval Recovery,7:rep3/20,630.0,660.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,8,Interval On,8:rep4/20,660.0,690.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,9,Interval Recovery,9:rep4/20,690.0,720.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,10,Interval On,10:rep5/20,720.0,750.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,11,Interval Recovery,11:rep5/20,750.0,780.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,12,Interval On,12:rep6/20,780.0,810.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,13,Interval Recovery,13:rep6/20,810.0,840.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,14,Interval On,14:rep7/20,840.0,870.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,15,Interval Recovery,15:rep7/20,870.0,900.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,16,Interval On,16:rep8/20,900.0,930.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,17,Interval Recovery,17:rep8/20,930.0,960.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,18,Interval On,18:rep9/20,960.0,990.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,19,Interval Recovery,19:rep9/20,990.0,1020.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,20,Interval On,20:rep10/20,1020.0,1050.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,21,Interval Recovery,21:rep10/20,1050.0,1080.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,22,Interval On,22:rep11/20,1080.0,1110.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,23,Interval Recovery,23:rep11/20,1110.0,1140.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,24,Interval On,24:rep12/20,1140.0,1170.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,25,Interval Recovery,25:rep12/20,1170.0,1200.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,26,Interval On,26:rep13/20,1200.0,1230.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,27,Interval Recovery,27:rep13/20,1230.0,1260.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,28,Interval On,28:rep14/20,1260.0,1290.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,29,Interval Recovery,29:rep14/20,1290.0,1320.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,30,Interval On,30:rep15/20,1320.0,1350.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,31,Interval Recovery,31:rep15/20,1350.0,1380.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,32,Interval On,32:rep16/20,1380.0,1410.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,33,Interval Recovery,33:rep16/20,1410.0,1440.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,34,Interval On,34:rep17/20,1440.0,1470.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,35,Interval Recovery,35:rep17/20,1470.0,1500.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,36,Interval On,36:rep18/20,1500.0,1530.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,37,Interval Recovery,37:rep18/20,1530.0,1560.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,38,Interval On,38:rep19/20,1560.0,1590.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,39,Interval Recovery,39:rep19/20,1590.0,1620.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,40,Interval On,40:rep20/20,1620.0,1650.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,41,Interval Recovery,41:rep20/20,1650.0,1680.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,42,SteadyState,,1680.0,1980.0,300.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,43,Interval On,43:rep1/20,1980.0,2010.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,44,Interval Recovery,44:rep1/20,2010.0,2040.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,45,Interval On,45:rep2/20,2040.0,2070.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,46,Interval Recovery,46:rep2/20,2070.0,2100.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,47,Interval On,47:rep3/20,2100.0,2130.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,48,Interval Recovery,48:rep3/20,2130.0,2160.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,49,Interval On,49:rep4/20,2160.0,2190.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,50,Interval Recovery,50:rep4/20,2190.0,2220.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,51,Interval On,51:rep5/20,2220.0,2250.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,52,Interval Recovery,52:rep5/20,2250.0,2280.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,53,Interval On,53:rep6/20,2280.0,2310.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,54,Interval Recovery,54:rep6/20,2310.0,2340.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,55,Interval On,55:rep7/20,2340.0,2370.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,56,Interval Recovery,56:rep7/20,2370.0,2400.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,57,Interval On,57:rep8/20,2400.0,2430.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,58,Interval Recovery,58:rep8/20,2430.0,2460.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,59,Interval On,59:rep9/20,2460.0,2490.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,60,Interval Recovery,60:rep9/20,2490.0,2520.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,61,Interval On,61:rep10/20,2520.0,2550.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,62,Interval Recovery,62:rep10/20,2550.0,2580.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,63,Interval On,63:rep11/20,2580.0,2610.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,64,Interval Recovery,64:rep11/20,2610.0,2640.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,65,Interval On,65:rep12/20,2640.0,2670.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,66,Interval Recovery,66:rep12/20,2670.0,2700.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,67,Interval On,67:rep13/20,2700.0,2730.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,68,Interval Recovery,68:rep13/20,2730.0,2760.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,69,Interval On,69:rep14/20,2760.0,2790.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,70,Interval Recovery,70:rep14/20,2790.0,2820.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,71,Interval On,71:rep15/20,2820.0,2850.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,72,Interval Recovery,72:rep15/20,2850.0,2880.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,73,Interval On,73:rep16/20,2880.0,2910.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,74,Interval Recovery,74:rep16/20,2910.0,2940.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,75,Interval On,75:rep17/20,2940.0,2970.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,76,Interval Recovery,76:rep17/20,2970.0,3000.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,77,Interval On,77:rep18/20,3000.0,3030.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,78,Interval Recovery,78:rep18/20,3030.0,3060.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,79,Interval On,79:rep19/20,3060.0,3090.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,80,Interval Recovery,80:rep19/20,3090.0,3120.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,81,Interval On,81:rep20/20,3120.0,3150.0,30.0,1.2,192.0,192.0,192.0,,vo2,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,82,Interval Recovery,82:rep20/20,3150.0,3180.0,30.0,0.6,96.0,96.0,96.0,,recovery,160
+26,VO2_2_30-30.zwo.txt,VO2 2 - 30/30,83,Cooldown,,3180.0,3600.0,420.0,0.5,80.0,96.0,64.0,,recovery,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,1,Warmup,,0.0,480.0,480.0,0.65,104.0,80.0,128.0,,endurance,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,2,Interval On,2:rep1/6,480.0,660.0,180.0,1.15,184.0,184.0,184.0,,vo2,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,3,Interval Recovery,3:rep1/6,660.0,840.0,180.0,0.6,96.0,96.0,96.0,,recovery,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,4,Interval On,4:rep2/6,840.0,1020.0,180.0,1.15,184.0,184.0,184.0,,vo2,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,5,Interval Recovery,5:rep2/6,1020.0,1200.0,180.0,0.6,96.0,96.0,96.0,,recovery,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,6,Interval On,6:rep3/6,1200.0,1380.0,180.0,1.15,184.0,184.0,184.0,,vo2,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,7,Interval Recovery,7:rep3/6,1380.0,1560.0,180.0,0.6,96.0,96.0,96.0,,recovery,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,8,Interval On,8:rep4/6,1560.0,1740.0,180.0,1.15,184.0,184.0,184.0,,vo2,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,9,Interval Recovery,9:rep4/6,1740.0,1920.0,180.0,0.6,96.0,96.0,96.0,,recovery,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,10,Interval On,10:rep5/6,1920.0,2100.0,180.0,1.15,184.0,184.0,184.0,,vo2,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,11,Interval Recovery,11:rep5/6,2100.0,2280.0,180.0,0.6,96.0,96.0,96.0,,recovery,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,12,Interval On,12:rep6/6,2280.0,2460.0,180.0,1.15,184.0,184.0,184.0,,vo2,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,13,Interval Recovery,13:rep6/6,2460.0,2640.0,180.0,0.6,96.0,96.0,96.0,,recovery,160
+27,VO2_3_6x3.zwo.txt,VO2 3 - 6x3,14,Cooldown,,2640.0,3060.0,420.0,0.5,80.0,96.0,64.0,,recovery,160
+28,VO2_4_Descending.zwo.txt,VO2 4 - Descending,1,Warmup,,0.0,480.0,480.0,0.65,104.0,80.0,128.0,,endurance,160
+28,VO2_4_Descending.zwo.txt,VO2 4 - Descending,2,SteadyState,,480.0,780.0,300.0,1.1,176.0,176.0,176.0,,vo2,160
+28,VO2_4_Descending.zwo.txt,VO2 4 - Descending,3,SteadyState,,780.0,1020.0,240.0,1.12,179.2,179.2,179.2,,vo2,160
+28,VO2_4_Descending.zwo.txt,VO2 4 - Descending,4,SteadyState,,1020.0,1200.0,180.0,1.15,184.0,184.0,184.0,,vo2,160
+28,VO2_4_Descending.zwo.txt,VO2 4 - Descending,5,SteadyState,,1200.0,1320.0,120.0,1.18,188.8,188.8,188.8,,vo2,160
+28,VO2_4_Descending.zwo.txt,VO2 4 - Descending,6,SteadyState,,1320.0,1620.0,300.0,0.6,96.0,96.0,96.0,,recovery,160
+28,VO2_4_Descending.zwo.txt,VO2 4 - Descending,7,Cooldown,,1620.0,2040.0,420.0,0.5,80.0,96.0,64.0,,recovery,160

@@ -1,0 +1,467 @@
+{
+  "version": "2.7",
+  "title": "Athlete Memory Engine 1",
+  "summary": {
+    "total_memories": 10,
+    "confirmed": 7,
+    "likely": 2,
+    "learning": 1
+  },
+  "memories": [
+    {
+      "id": "cycling-aerobic-efficiency",
+      "title": "Aerobic efficiency is improving",
+      "rule": "Cycling output has increased relative to heart-rate cost across the 2026 build.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "cycling",
+        "threshold",
+        "endurance"
+      ],
+      "evidence": [
+        "7 monthly cycling data points",
+        "165 rides in monthly summaries",
+        "172 cycling activities across 7 months"
+      ],
+      "coaching_use": "Use power-at-HR and durability as primary progress markers; avoid judging fitness from raw average power alone.",
+      "source_ids": [
+        "cycling-efficiency",
+        "cycling-avg_np_proxy_w",
+        "cycling-avg_power_at_150bpm_w",
+        "cycling-avg_hr_bpm"
+      ],
+      "caution": "This is a longitudinal association; route, cooling, and workout mix still affect comparisons.",
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "consistency-primary-driver",
+      "title": "Consistency is a primary strength",
+      "rule": "Frequent training across multiple months is the most stable behavioral feature in the current dataset.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "global",
+        "cycling",
+        "running",
+        "strength"
+      ],
+      "evidence": [
+        "204 imported activities",
+        "7 months represented in Engine V2"
+      ],
+      "coaching_use": "Protect weekly consistency before adding extra intensity or complexity.",
+      "source_ids": [
+        "engine-v2-coverage"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "body-mass-power-to-weight",
+      "title": "Lower body mass is supporting relative performance",
+      "rule": "The 2026 weight reduction is materially improving power-to-weight while cycling output is preserved or improving.",
+      "status": "likely",
+      "confidence_pct": 78,
+      "applies_to": [
+        "body",
+        "cycling",
+        "running"
+      ],
+      "evidence": [
+        "7 body-composition monthly points",
+        "Goal-aware colour logic active"
+      ],
+      "coaching_use": "Continue the cut conservatively and treat power, recovery, and muscle retention as guardrails.",
+      "source_ids": [
+        "body-composition"
+      ],
+      "caution": "This does not prove weight loss caused the cycling improvement; both changed during the same training period.",
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "recovery-source-policy",
+      "title": "Garmin-first recovery history",
+      "rule": "Use Garmin as the primary long-term recovery source and Whoop to fill dates before Garmin coverage or missing Garmin days.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "recovery",
+        "coach",
+        "periodization"
+      ],
+      "evidence": [
+        "92 Garmin-covered days",
+        "88 Whoop-filled days"
+      ],
+      "coaching_use": "Always retain source attribution and avoid treating Garmin and Whoop proprietary scores as directly interchangeable.",
+      "source_ids": [
+        "recovery-engine-policy"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "running-model-building",
+      "title": "Running model is still building",
+      "rule": "Running recommendations should emphasize consistency and pace-at-HR until more comparable runs are available.",
+      "status": "emerging",
+      "confidence_pct": 62,
+      "applies_to": [
+        "running",
+        "five_k"
+      ],
+      "evidence": [
+        "20 imported running activities",
+        "Pace and HR fields available from FIT files"
+      ],
+      "coaching_use": "Avoid overfitting a 5K forecast to a small or mixed-intensity sample.",
+      "source_ids": [
+        "running-activity-coverage"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "structured-execution-baseline",
+      "title": "Structured execution has a usable baseline",
+      "rule": "FIT-to-ZWO matching now provides a repeatable execution history for planned cycling sessions.",
+      "status": "likely",
+      "confidence_pct": 78,
+      "applies_to": [
+        "cycling",
+        "structured",
+        "execution"
+      ],
+      "evidence": [
+        "16 matched structured workouts",
+        "Average execution 79.6/100"
+      ],
+      "coaching_use": "Use execution components to distinguish pacing skill from fitness and recovery limitations.",
+      "source_ids": [
+        "execution-engine-v2"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "goal-context-ftp",
+      "title": "FTP goal context",
+      "rule": "Current coaching decisions should account for the FTP target and its present progress.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "goals",
+        "ftp"
+      ],
+      "evidence": [
+        "Start 165.0 W",
+        "Current 198.0 W",
+        "Goal 250.0 W"
+      ],
+      "coaching_use": "Use this goal to rank session contribution without allowing one goal to override recovery safety.",
+      "source_ids": [
+        "goal-ftp"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "goal-context-weight",
+      "title": "Weight goal context",
+      "rule": "Current coaching decisions should account for the Weight target and its present progress.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "goals",
+        "weight"
+      ],
+      "evidence": [
+        "Start 208.0 lb",
+        "Current 175.2 lb",
+        "Goal 170.0 lb"
+      ],
+      "coaching_use": "Use this goal to rank session contribution without allowing one goal to override recovery safety.",
+      "source_ids": [
+        "goal-weight"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "goal-context-five_k",
+      "title": "5K goal context",
+      "rule": "Current coaching decisions should account for the 5K target and its present progress.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "goals",
+        "five_k"
+      ],
+      "evidence": [
+        "Start 1860.0 time",
+        "Current 1756.0 time",
+        "Goal 1500.0 time"
+      ],
+      "coaching_use": "Use this goal to rank session contribution without allowing one goal to override recovery safety.",
+      "source_ids": [
+        "goal-five_k"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "goal-context-body_fat",
+      "title": "Body fat goal context",
+      "rule": "Current coaching decisions should account for the Body fat target and its present progress.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "goals",
+        "body_fat"
+      ],
+      "evidence": [
+        "Start 30.6 %",
+        "Current 27.1 %",
+        "Goal 15.0 %"
+      ],
+      "coaching_use": "Use this goal to rank session contribution without allowing one goal to override recovery safety.",
+      "source_ids": [
+        "goal-body_fat"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    }
+  ],
+  "confirmed": [
+    {
+      "id": "cycling-aerobic-efficiency",
+      "title": "Aerobic efficiency is improving",
+      "rule": "Cycling output has increased relative to heart-rate cost across the 2026 build.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "cycling",
+        "threshold",
+        "endurance"
+      ],
+      "evidence": [
+        "7 monthly cycling data points",
+        "165 rides in monthly summaries",
+        "172 cycling activities across 7 months"
+      ],
+      "coaching_use": "Use power-at-HR and durability as primary progress markers; avoid judging fitness from raw average power alone.",
+      "source_ids": [
+        "cycling-efficiency",
+        "cycling-avg_np_proxy_w",
+        "cycling-avg_power_at_150bpm_w",
+        "cycling-avg_hr_bpm"
+      ],
+      "caution": "This is a longitudinal association; route, cooling, and workout mix still affect comparisons.",
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "consistency-primary-driver",
+      "title": "Consistency is a primary strength",
+      "rule": "Frequent training across multiple months is the most stable behavioral feature in the current dataset.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "global",
+        "cycling",
+        "running",
+        "strength"
+      ],
+      "evidence": [
+        "204 imported activities",
+        "7 months represented in Engine V2"
+      ],
+      "coaching_use": "Protect weekly consistency before adding extra intensity or complexity.",
+      "source_ids": [
+        "engine-v2-coverage"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "recovery-source-policy",
+      "title": "Garmin-first recovery history",
+      "rule": "Use Garmin as the primary long-term recovery source and Whoop to fill dates before Garmin coverage or missing Garmin days.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "recovery",
+        "coach",
+        "periodization"
+      ],
+      "evidence": [
+        "92 Garmin-covered days",
+        "88 Whoop-filled days"
+      ],
+      "coaching_use": "Always retain source attribution and avoid treating Garmin and Whoop proprietary scores as directly interchangeable.",
+      "source_ids": [
+        "recovery-engine-policy"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "goal-context-ftp",
+      "title": "FTP goal context",
+      "rule": "Current coaching decisions should account for the FTP target and its present progress.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "goals",
+        "ftp"
+      ],
+      "evidence": [
+        "Start 165.0 W",
+        "Current 198.0 W",
+        "Goal 250.0 W"
+      ],
+      "coaching_use": "Use this goal to rank session contribution without allowing one goal to override recovery safety.",
+      "source_ids": [
+        "goal-ftp"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "goal-context-weight",
+      "title": "Weight goal context",
+      "rule": "Current coaching decisions should account for the Weight target and its present progress.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "goals",
+        "weight"
+      ],
+      "evidence": [
+        "Start 208.0 lb",
+        "Current 175.2 lb",
+        "Goal 170.0 lb"
+      ],
+      "coaching_use": "Use this goal to rank session contribution without allowing one goal to override recovery safety.",
+      "source_ids": [
+        "goal-weight"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "goal-context-five_k",
+      "title": "5K goal context",
+      "rule": "Current coaching decisions should account for the 5K target and its present progress.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "goals",
+        "five_k"
+      ],
+      "evidence": [
+        "Start 1860.0 time",
+        "Current 1756.0 time",
+        "Goal 1500.0 time"
+      ],
+      "coaching_use": "Use this goal to rank session contribution without allowing one goal to override recovery safety.",
+      "source_ids": [
+        "goal-five_k"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "goal-context-body_fat",
+      "title": "Body fat goal context",
+      "rule": "Current coaching decisions should account for the Body fat target and its present progress.",
+      "status": "confirmed",
+      "confidence_pct": 92,
+      "applies_to": [
+        "goals",
+        "body_fat"
+      ],
+      "evidence": [
+        "Start 30.6 %",
+        "Current 27.1 %",
+        "Goal 15.0 %"
+      ],
+      "coaching_use": "Use this goal to rank session contribution without allowing one goal to override recovery safety.",
+      "source_ids": [
+        "goal-body_fat"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    }
+  ],
+  "likely": [
+    {
+      "id": "body-mass-power-to-weight",
+      "title": "Lower body mass is supporting relative performance",
+      "rule": "The 2026 weight reduction is materially improving power-to-weight while cycling output is preserved or improving.",
+      "status": "likely",
+      "confidence_pct": 78,
+      "applies_to": [
+        "body",
+        "cycling",
+        "running"
+      ],
+      "evidence": [
+        "7 body-composition monthly points",
+        "Goal-aware colour logic active"
+      ],
+      "coaching_use": "Continue the cut conservatively and treat power, recovery, and muscle retention as guardrails.",
+      "source_ids": [
+        "body-composition"
+      ],
+      "caution": "This does not prove weight loss caused the cycling improvement; both changed during the same training period.",
+      "last_updated": "2026-07-10"
+    },
+    {
+      "id": "structured-execution-baseline",
+      "title": "Structured execution has a usable baseline",
+      "rule": "FIT-to-ZWO matching now provides a repeatable execution history for planned cycling sessions.",
+      "status": "likely",
+      "confidence_pct": 78,
+      "applies_to": [
+        "cycling",
+        "structured",
+        "execution"
+      ],
+      "evidence": [
+        "16 matched structured workouts",
+        "Average execution 79.6/100"
+      ],
+      "coaching_use": "Use execution components to distinguish pacing skill from fitness and recovery limitations.",
+      "source_ids": [
+        "execution-engine-v2"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    }
+  ],
+  "learning": [
+    {
+      "id": "running-model-building",
+      "title": "Running model is still building",
+      "rule": "Running recommendations should emphasize consistency and pace-at-HR until more comparable runs are available.",
+      "status": "emerging",
+      "confidence_pct": 62,
+      "applies_to": [
+        "running",
+        "five_k"
+      ],
+      "evidence": [
+        "20 imported running activities",
+        "Pace and HR fields available from FIT files"
+      ],
+      "coaching_use": "Avoid overfitting a 5K forecast to a small or mixed-intensity sample.",
+      "source_ids": [
+        "running-activity-coverage"
+      ],
+      "caution": null,
+      "last_updated": "2026-07-10"
+    }
+  ],
+  "method_note": "Memories are evidence-backed rules derived from the current local dataset. Confirmed means repeatedly supported or explicitly configured; likely and emerging memories remain provisional."
+}

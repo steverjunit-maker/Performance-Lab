@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+  <author>Performance Lab</author>
+  <name>Aerobic Endurance Run</name>
+  <description>Develop aerobic durability at a sustainable running intensity.</description>
+  <sportType>run</sportType>
+  <durationType>time</durationType>
+  <tags><tag name="Performance Lab"/></tags>
+  <workout>
+    <Warmup Duration="600" PowerLow="0.350" PowerHigh="0.680" pace="0"/>
+    <SteadyState Duration="2700" Power="0.720" pace="0"/>
+    <Cooldown Duration="300" PowerLow="0.600" PowerHigh="0.300" pace="0"/>
+    <textevent timeoffset="1080" message="Settle into rhythm. Smooth and controlled." duration="10"/>
+    <textevent timeoffset="2232" message="Stay tall, relaxed, and protect your stride." duration="10"/>
+    <textevent timeoffset="3168" message="Finish the planned work with the same form." duration="10"/>
+  </workout>
+</workout_file>

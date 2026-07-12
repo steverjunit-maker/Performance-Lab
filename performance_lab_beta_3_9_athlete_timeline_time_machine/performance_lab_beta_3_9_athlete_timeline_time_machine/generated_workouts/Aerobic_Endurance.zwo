@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+  <author>Performance Lab</author>
+  <name>Aerobic Endurance</name>
+  <description>Develop aerobic durability and low-cost training volume. Built from current Performance Lab readiness (74/100), Athlete DNA and coaching priorities.</description>
+  <sportType>bike</sportType>
+  <tags><tag name="Performance Lab"/></tags>
+  <workout>
+    <Warmup Duration="600" PowerLow="0.400" PowerHigh="0.650" pace="0"/>
+    <SteadyState Duration="2820" Power="0.680" pace="0"/>
+    <textevent timeoffset="1020" message="Settle in. Smooth pressure and relaxed shoulders." duration="10"/>
+    <textevent timeoffset="1800" message="Stay patient. Good form makes the work count." duration="10"/>
+    <textevent timeoffset="3180" message="Finish the plan, not more than the plan." duration="10"/>
+    <Cooldown Duration="180" PowerLow="0.500" PowerHigh="0.300" pace="0"/>
+  </workout>
+</workout_file>

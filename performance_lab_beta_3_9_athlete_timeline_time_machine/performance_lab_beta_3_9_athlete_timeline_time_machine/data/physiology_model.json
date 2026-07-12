@@ -1,0 +1,204 @@
+{
+  "version": "3.0",
+  "title": "Physiology Model 1",
+  "summary": {
+    "activities_modeled": 204,
+    "cycling_activities": 172,
+    "running_activities": 20,
+    "quality_sessions_with_recovery": 7,
+    "models_active": 5
+  },
+  "time_of_day": {
+    "buckets": [
+      {
+        "bucket": "Morning",
+        "count": 118,
+        "avg_efficiency": 0.964,
+        "avg_power_150": 145.3,
+        "avg_hr": 131.9,
+        "avg_np": 129.5
+      },
+      {
+        "bucket": "Afternoon",
+        "count": 31,
+        "avg_efficiency": 0.924,
+        "avg_power_150": 139.6,
+        "avg_hr": 136.4,
+        "avg_np": 128.2
+      },
+      {
+        "bucket": "Evening",
+        "count": 23,
+        "avg_efficiency": 1.039,
+        "avg_power_150": 155.8,
+        "avg_hr": 142.2,
+        "avg_np": 150.2
+      }
+    ],
+    "best_bucket": {
+      "bucket": "Evening",
+      "count": 23,
+      "avg_efficiency": 1.039,
+      "avg_power_150": 155.8,
+      "avg_hr": 142.2,
+      "avg_np": 150.2
+    },
+    "effect_pct": 12.4
+  },
+  "recovery_performance": {
+    "correlation": 0.63,
+    "high_readiness_count": 3,
+    "low_readiness_count": 1,
+    "high_readiness_efficiency": 1.089,
+    "low_readiness_efficiency": 1.052,
+    "effect_pct": 3.5
+  },
+  "fatigue_tolerance": {
+    "groups": [
+      {
+        "label": "Fresh / rested",
+        "count": 23,
+        "avg_efficiency": 0.953,
+        "avg_hr": 139.3,
+        "avg_np": 137.0
+      },
+      {
+        "label": "1 prior day",
+        "count": 12,
+        "avg_efficiency": 0.946,
+        "avg_hr": 141.1,
+        "avg_np": 140.9
+      },
+      {
+        "label": "2+ prior days",
+        "count": 137,
+        "avg_efficiency": 0.971,
+        "avg_hr": 132.6,
+        "avg_np": 130.4
+      }
+    ],
+    "effect_pct": 1.9
+  },
+  "recovery_response": [
+    {
+      "session_type": "Running day",
+      "count": 18,
+      "next_day_readiness_change": 6.3
+    },
+    {
+      "session_type": "Quality cycling",
+      "count": 7,
+      "next_day_readiness_change": 3.3
+    },
+    {
+      "session_type": "Endurance / free ride",
+      "count": 74,
+      "next_day_readiness_change": 0.2
+    }
+  ],
+  "best_conditions": {
+    "sample_count": 43,
+    "typical_time_bucket": "Morning",
+    "avg_readiness": 57.9,
+    "avg_sleep_min": 452.0,
+    "avg_hrv_ms": 50.2,
+    "avg_efficiency": 1.098,
+    "avg_power_150": 167.1
+  },
+  "drivers": [
+    {
+      "driver": "HRV",
+      "relationship": "positive",
+      "strength": 0.88,
+      "sample_count": 7,
+      "confidence": "low"
+    },
+    {
+      "driver": "Readiness",
+      "relationship": "positive",
+      "strength": 0.63,
+      "sample_count": 7,
+      "confidence": "low"
+    },
+    {
+      "driver": "Sleep duration",
+      "relationship": "positive",
+      "strength": 0.2,
+      "sample_count": 7,
+      "confidence": "low"
+    }
+  ],
+  "models": [
+    {
+      "id": "time-of-day",
+      "title": "Time-of-day response",
+      "status": "active",
+      "confidence": "high",
+      "finding": "Evening currently shows the strongest cycling efficiency. The observed spread versus the weakest bucket is 12.4%.",
+      "evidence": [
+        "Morning: 118 rides, efficiency 0.964",
+        "Afternoon: 31 rides, efficiency 0.924",
+        "Evening: 23 rides, efficiency 1.039"
+      ],
+      "coaching_use": "Prefer the strongest time window for key sessions when schedule permits.",
+      "caution": "Workout type, cooling, fueling, and accumulated fatigue may explain part of the difference."
+    },
+    {
+      "id": "recovery-performance",
+      "title": "Recovery-performance response",
+      "status": "active",
+      "confidence": "low",
+      "finding": "Quality-session efficiency is 3.5% higher on high-readiness days versus low-readiness days.",
+      "evidence": [
+        "7 quality cycling sessions with same-day recovery context",
+        "Readiness correlation with efficiency: 0.63"
+      ],
+      "coaching_use": "Use low-readiness days to protect quality rather than forcing the planned intensity.",
+      "caution": "Readiness scores from Garmin and Whoop are normalized but not identical."
+    },
+    {
+      "id": "fatigue-tolerance",
+      "title": "Fatigue tolerance",
+      "status": "active",
+      "confidence": "medium",
+      "finding": "After 2+ consecutive active days, cycling efficiency is 1.9% higher than after a rest day.",
+      "evidence": [
+        "Fresh / rested: 23 rides, efficiency 0.953",
+        "1 prior day: 12 rides, efficiency 0.946",
+        "2+ prior days: 137 rides, efficiency 0.971"
+      ],
+      "coaching_use": "Use this pattern to decide whether a third consecutive training day should remain easy.",
+      "caution": "Active-day streak does not yet account for strength-training load because strength data is not fully integrated."
+    },
+    {
+      "id": "recovery-half-life",
+      "title": "Recovery response by session type",
+      "status": "active",
+      "confidence": "high",
+      "finding": "Running day currently has the most favorable next-day readiness change; Endurance / free ride has the largest cost.",
+      "evidence": [
+        "Running day: +6.3 readiness points across 18 days",
+        "Quality cycling: +3.3 readiness points across 7 days",
+        "Endurance / free ride: +0.2 readiness points across 74 days"
+      ],
+      "coaching_use": "Space the highest-cost session types farther apart when readiness is already suppressed.",
+      "caution": "Readiness change is affected by sleep, stress, and non-training life factors."
+    },
+    {
+      "id": "best-performance-conditions",
+      "title": "Best-performance conditions",
+      "status": "active",
+      "confidence": "high",
+      "finding": "Top-quartile cycling efficiency most often appears in the Morning window.",
+      "evidence": [
+        "Top sample: 43 rides",
+        "Average readiness: 57.9",
+        "Average sleep: 452.0 min",
+        "Average Power @150 bpm: 167.1 W"
+      ],
+      "coaching_use": "Use these conditions as a target environment for testing FTP or key threshold sessions.",
+      "caution": "These are recurring conditions, not proof that any single factor caused the performance."
+    }
+  ],
+  "method_note": "Physiology Model 1 describes associations in this athlete\u2019s local dataset. It is not a medical model and does not establish causation."
+}

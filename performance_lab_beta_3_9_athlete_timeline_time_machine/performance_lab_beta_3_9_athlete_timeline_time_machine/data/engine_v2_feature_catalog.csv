@@ -1,0 +1,10 @@
+feature,description,status
+record_stream_engine,"Stores/analyzes second-by-second power, HR, cadence streams",complete
+power_curve_engine,Calculates best 5s/15s/30s/1m/2m/5m/10m/20m power,complete
+fixed_hr_efficiency,Estimates Power @150 bpm for cycling efficiency tracking,complete
+drift_engine,Calculates HR drift and efficiency drift where streams allow,complete
+zone_engine,Calculates HR zone time using practical athlete-specific zones,complete
+sport_specific_metrics,"Separates cycling, running, walking and other metrics",complete
+stream_quality,Scores whether power/HR/cadence streams are available,complete
+monthly_sport_rollups,Creates month-by-sport trend inputs,complete
+prediction_ready_outputs,Creates metrics needed for future prediction/adaptation engines,ready

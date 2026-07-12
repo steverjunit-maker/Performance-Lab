@@ -1,0 +1,13 @@
+{
+  "engine_version": "2.0-complete-beta-1.8.2",
+  "activity_metrics": 200,
+  "activities_with_streams": 15,
+  "activities_with_power": 189,
+  "activities_with_hr": 200,
+  "activities_with_cadence": 200,
+  "stream_points": 24896,
+  "power_curve_rows": 120,
+  "monthly_rollup_rows": 14,
+  "engine_features": 9,
+  "note": "Beta 1.8.2 completes Engine V2 foundations: stream-aware activity metrics, expanded power curves, sport-specific monthly rollups, drift/zone/cadence metrics, and prediction-ready outputs."
+}

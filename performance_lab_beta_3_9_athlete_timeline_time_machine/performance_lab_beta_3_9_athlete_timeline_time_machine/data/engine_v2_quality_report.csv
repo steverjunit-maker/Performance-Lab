@@ -1,0 +1,6 @@
+component,value,status
+Activity coverage,200,complete
+Stream coverage,15,partial - limited to imported FIT record streams
+Power curve metrics,120,complete where power stream exists
+Running metrics,19,complete for summary + pace; stream metrics when available
+Recovery/Body integration,available via existing data,next engine layer

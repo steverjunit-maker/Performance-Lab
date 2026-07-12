@@ -1,0 +1,148 @@
+{
+  "version": "2.9",
+  "title": "Plan Feedback Loop 1",
+  "mode": "retrospective calibration",
+  "window": {
+    "start": "2026-07-05",
+    "end": "2026-07-11",
+    "days": 7
+  },
+  "plan_snapshot": {
+    "plan_version": "2.8",
+    "snapshot_date": "2026-07-11",
+    "primary_emphasis": "Aerobic volume",
+    "confidence_pct": 75,
+    "planned_counts": {
+      "walk_recovery": 3,
+      "running": 2,
+      "strength": 1,
+      "cycling_quality": 1
+    }
+  },
+  "adherence_pct": 57.1,
+  "planned_distribution": {
+    "walk_recovery": 3,
+    "running": 2,
+    "strength": 1,
+    "cycling_quality": 1
+  },
+  "actual_distribution": {
+    "running": 2,
+    "cycling_quality": 3,
+    "cycling_endurance": 1,
+    "walk_recovery": 1
+  },
+  "alignment": [
+    {
+      "bucket": "cycling_quality",
+      "planned": 1,
+      "actual": 3,
+      "matched": 1,
+      "status": "met"
+    },
+    {
+      "bucket": "running",
+      "planned": 2,
+      "actual": 2,
+      "matched": 2,
+      "status": "met"
+    },
+    {
+      "bucket": "strength",
+      "planned": 1,
+      "actual": 0,
+      "matched": 0,
+      "status": "missing"
+    },
+    {
+      "bucket": "walk_recovery",
+      "planned": 3,
+      "actual": 1,
+      "matched": 1,
+      "status": "partial"
+    }
+  ],
+  "recent_activities": [
+    {
+      "date": "2026-07-06",
+      "activity_id": "185",
+      "name": "M3 W1 Threshold.fit",
+      "sport": "cycling",
+      "category": "Threshold",
+      "bucket": "cycling_quality",
+      "duration_min": 55.9
+    },
+    {
+      "date": "2026-07-07",
+      "activity_id": "177",
+      "name": "7-7-26 TR 4 Mile Z2.fit",
+      "sport": "running",
+      "category": "Zone 2 Run",
+      "bucket": "running",
+      "duration_min": 49.9
+    },
+    {
+      "date": "2026-07-08",
+      "activity_id": "187",
+      "name": "M3 W1 VO2 Max.fit",
+      "sport": "cycling",
+      "category": "VO2",
+      "bucket": "cycling_quality",
+      "duration_min": 43.3
+    },
+    {
+      "date": "2026-07-09",
+      "activity_id": "191",
+      "name": "7-9-26 TR 4 Mile Z2.fit",
+      "sport": "running",
+      "category": "Zone 2 Run",
+      "bucket": "running",
+      "duration_min": 51.3
+    },
+    {
+      "date": "2026-07-09",
+      "activity_id": "192",
+      "name": "7-9-26 Grass Cutting.fit",
+      "sport": "walking",
+      "category": "Walk",
+      "bucket": "walk_recovery",
+      "duration_min": 33.1
+    },
+    {
+      "date": "2026-07-10",
+      "activity_id": "193",
+      "name": "M3 W1 Sweet Spot.fit",
+      "sport": "cycling",
+      "category": "Sweet Spot",
+      "bucket": "cycling_quality",
+      "duration_min": 60.5
+    },
+    {
+      "date": "2026-07-11",
+      "activity_id": "190",
+      "name": "7-11-26 Z Long Endurance.fit",
+      "sport": "cycling",
+      "category": "Long Endurance",
+      "bucket": "cycling_endurance",
+      "duration_min": 100.8
+    }
+  ],
+  "adjustments": [
+    {
+      "priority": "high",
+      "action": "Reduce the next hard-session priority",
+      "reason": "Three or more quality cycling sessions are already present in the trailing seven days."
+    }
+  ],
+  "next_action": {
+    "title": "Easy aerobic or recovery session",
+    "confidence_pct": 75,
+    "reason": "Three or more quality cycling sessions are already present in the trailing seven days."
+  },
+  "learning_state": {
+    "plan_feedback_cycles": 1,
+    "status": "calibrating",
+    "note": "This first version uses the trailing seven days as calibration. Future imported activities after the plan snapshot will allow true prospective plan adherence."
+  },
+  "method_note": "Flexible adherence matches training purpose rather than exact weekdays. Recovery and pain always override plan adherence."
+}
